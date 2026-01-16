@@ -1,0 +1,4067 @@
+{
+  "module": "ПМ 06 «Создание web-ресурсов»",
+  "total_questions": 290,
+  "generated_at": "2026-01-15",
+  "questions": [
+    {
+      "id": 1,
+      "section": "РО 6.1",
+      "question": "Which tag is used for the largest heading?",
+      "options": {
+        "A": "<h3>",
+        "B": "<h6>",
+        "C": "<head>",
+        "D": "<h1>",
+        "E": "<title>"
+      },
+      "answer": "D",
+      "answer_text": "<h1>"
+    },
+    {
+      "id": 2,
+      "section": "РО 6.1",
+      "question": "Which tag contains the visible content of a web page?",
+      "options": {
+        "A": "<body>",
+        "B": "<main>",
+        "C": "<content>",
+        "D": "<section>",
+        "E": "<page>"
+      },
+      "answer": "A",
+      "answer_text": "<body>"
+    },
+    {
+      "id": 3,
+      "section": "РО 6.1",
+      "question": "Which tag is used to insert an image?",
+      "options": {
+        "A": "<pic>",
+        "B": "<image>",
+        "C": "<src>",
+        "D": "<img>",
+        "E": "<photo>"
+      },
+      "answer": "D",
+      "answer_text": "<img>"
+    },
+    {
+      "id": 4,
+      "section": "РО 6.1",
+      "question": "Which attribute specifies the image path?",
+      "options": {
+        "A": "alt",
+        "B": "src",
+        "C": "link",
+        "D": "href",
+        "E": "path"
+      },
+      "answer": "B",
+      "answer_text": "src"
+    },
+    {
+      "id": 5,
+      "section": "РО 6.1",
+      "question": "Which tag creates a hyperlink?",
+      "options": {
+        "A": "<link>",
+        "B": "<url>",
+        "C": "<goto>",
+        "D": "<a>",
+        "E": "<href>"
+      },
+      "answer": "D",
+      "answer_text": "<a>"
+    },
+    {
+      "id": 6,
+      "section": "РО 6.1",
+      "question": "What does the alt attribute describe?",
+      "options": {
+        "A": "Link destination",
+        "B": "Image size",
+        "C": "Image description",
+        "D": "Image border",
+        "E": "Font style"
+      },
+      "answer": "C",
+      "answer_text": "Image description"
+    },
+    {
+      "id": 7,
+      "section": "РО 6.1",
+      "question": "Which element creates an unordered list?",
+      "options": {
+        "A": "<ol>",
+        "B": "<ul>",
+        "C": "<li>",
+        "D": "<dl>",
+        "E": "<menu>"
+      },
+      "answer": "B",
+      "answer_text": "<ul>"
+    },
+    {
+      "id": 8,
+      "section": "РО 6.1",
+      "question": "Which tag is a block-level element?",
+      "options": {
+        "A": "<span>",
+        "B": "<a>",
+        "C": "<b>",
+        "D": "<div>",
+        "E": "<i>"
+      },
+      "answer": "D",
+      "answer_text": "<div>"
+    },
+    {
+      "id": 9,
+      "section": "РО 6.1",
+      "question": "Which tag does NOT require a closing tag?",
+      "options": {
+        "A": "<div>",
+        "B": "<span>",
+        "C": "<p>",
+        "D": "<img>",
+        "E": "<h1>"
+      },
+      "answer": "D",
+      "answer_text": "<img>"
+    },
+    {
+      "id": 10,
+      "section": "РО 6.1",
+      "question": "Which semantic tag defines navigation?",
+      "options": {
+        "A": "<header>",
+        "B": "<main>",
+        "C": "<nav>",
+        "D": "<footer>",
+        "E": "<aside>"
+      },
+      "answer": "C",
+      "answer_text": "<nav>"
+    },
+    {
+      "id": 11,
+      "section": "РО 6.1",
+      "question": "Which tag inserts a video?",
+      "options": {
+        "A": "<movie>",
+        "B": "<mp4>",
+        "C": "<media>",
+        "D": "<video>",
+        "E": "<show>"
+      },
+      "answer": "D",
+      "answer_text": "<video>"
+    },
+    {
+      "id": 12,
+      "section": "РО 6.1",
+      "question": "Which tag is used for tables?",
+      "options": {
+        "A": "<table>",
+        "B": "<tab>",
+        "C": "<grid>",
+        "D": "<data>",
+        "E": "<layout>"
+      },
+      "answer": "A",
+      "answer_text": "<table>"
+    },
+    {
+      "id": 13,
+      "section": "РО 6.1",
+      "question": "Which attribute opens a link in a new tab?",
+      "options": {
+        "A": "mode",
+        "B": "open",
+        "C": "blank",
+        "D": "new",
+        "E": "target"
+      },
+      "answer": "E",
+      "answer_text": "target"
+    },
+    {
+      "id": 14,
+      "section": "РО 6.1",
+      "question": "What does <br> do?",
+      "options": {
+        "A": "Creates a button",
+        "B": "Creates a new line",
+        "C": "Makes text bold",
+        "D": "Sets a border",
+        "E": "Inserts a link"
+      },
+      "answer": "B",
+      "answer_text": "Creates a new line"
+    },
+    {
+      "id": 15,
+      "section": "РО 6.1",
+      "question": "Which tag defines the footer area?",
+      "options": {
+        "A": "<under>",
+        "B": "<bottom>",
+        "C": "<footer>",
+        "D": "<end>",
+        "E": "<down>"
+      },
+      "answer": "C",
+      "answer_text": "<footer>"
+    },
+    {
+      "id": 16,
+      "section": "РО 6.1",
+      "question": "Which attribute in a form specifies the URL for sending data?",
+      "options": {
+        "A": "method",
+        "B": "action",
+        "C": "name",
+        "D": "type",
+        "E": "href"
+      },
+      "answer": "B",
+      "answer_text": "action"
+    },
+    {
+      "id": 17,
+      "section": "РО 6.1",
+      "question": "Which input type creates radio buttons?",
+      "options": {
+        "A": "text",
+        "B": "checkbox",
+        "C": "radio",
+        "D": "button",
+        "E": "round"
+      },
+      "answer": "C",
+      "answer_text": "radio"
+    },
+    {
+      "id": 18,
+      "section": "РО 6.1",
+      "question": "What does <meta charset=\"UTF-8\"> define?",
+      "options": {
+        "A": "Styles",
+        "B": "Encoding",
+        "C": "Font",
+        "D": "Template",
+        "E": "Script"
+      },
+      "answer": "B",
+      "answer_text": "Encoding"
+    },
+    {
+      "id": 19,
+      "section": "РО 6.1",
+      "question": "Which tag creates a button?",
+      "options": {
+        "A": "<btn>",
+        "B": "<input>",
+        "C": "<button>",
+        "D": "<click>",
+        "E": "<press>"
+      },
+      "answer": "C",
+      "answer_text": "<button>"
+    },
+    {
+      "id": 20,
+      "section": "РО 6.1",
+      "question": "What does <iframe> do?",
+      "options": {
+        "A": "Inserts text",
+        "B": "Adds style",
+        "C": "Embeds an external webpage",
+        "D": "Creates a list",
+        "E": "Embeds audio"
+      },
+      "answer": "C",
+      "answer_text": "Embeds an external webpage"
+    },
+    {
+      "id": 21,
+      "section": "РО 6.1",
+      "question": "Which HTML tag is semantic?",
+      "options": {
+        "A": "<div>",
+        "B": "<span>",
+        "C": "<section>",
+        "D": "<font>",
+        "E": "<i>"
+      },
+      "answer": "C",
+      "answer_text": "<section>"
+    },
+    {
+      "id": 22,
+      "section": "РО 6.1",
+      "question": "Which tag wraps the main article content?",
+      "options": {
+        "A": "<main>",
+        "B": "<article>",
+        "C": "<section>",
+        "D": "<body>",
+        "E": "<content>"
+      },
+      "answer": "B",
+      "answer_text": "<article>"
+    },
+    {
+      "id": 23,
+      "section": "РО 6.1",
+      "question": "Which tag defines a table header cell?",
+      "options": {
+        "A": "<td>",
+        "B": "<th>",
+        "C": "<tc>",
+        "D": "<hd>",
+        "E": "<thead>"
+      },
+      "answer": "B",
+      "answer_text": "<th>"
+    },
+    {
+      "id": 24,
+      "section": "РО 6.1",
+      "question": "What is the correct structure of an HTML document?",
+      "options": {
+        "A": "head → html → body",
+        "B": "html → body → head",
+        "C": "html → head → body",
+        "D": "body → html → head",
+        "E": "head → body → html"
+      },
+      "answer": "C",
+      "answer_text": "html → head → body"
+    },
+    {
+      "id": 25,
+      "section": "РО 6.1",
+      "question": "Which HTML element is used to display inline code?",
+      "options": {
+        "A": "<code>",
+        "B": "<script>",
+        "C": "<pre>",
+        "D": "<kbd>",
+        "E": "<cmd>"
+      },
+      "answer": "A",
+      "answer_text": "<code>"
+    },
+    {
+      "id": 26,
+      "section": "РО 6.1",
+      "question": "Which property changes text color?",
+      "options": {
+        "A": "text-color",
+        "B": "foreground",
+        "C": "font-color",
+        "D": "color",
+        "E": "text-style"
+      },
+      "answer": "A",
+      "answer_text": "text-color"
+    },
+    {
+      "id": 27,
+      "section": "РО 6.1",
+      "question": "Which selector selects a class?",
+      "options": {
+        "A": "#item",
+        "B": "*item",
+        "C": ".item",
+        "D": "&item",
+        "E": "%item"
+      },
+      "answer": "C",
+      "answer_text": ".item"
+    },
+    {
+      "id": 28,
+      "section": "РО 6.1",
+      "question": "Which selector selects an element by ID?",
+      "options": {
+        "A": "#header",
+        "B": ".header",
+        "C": "header",
+        "D": "$header",
+        "E": "&header"
+      },
+      "answer": "A",
+      "answer_text": "#header"
+    },
+    {
+      "id": 29,
+      "section": "РО 6.1",
+      "question": "Which property changes background color?",
+      "options": {
+        "A": "bg-color",
+        "B": "background-color",
+        "C": "fill-color",
+        "D": "background",
+        "E": "color-fill"
+      },
+      "answer": "B",
+      "answer_text": "background-color"
+    },
+    {
+      "id": 30,
+      "section": "РО 6.1",
+      "question": "How do you set Flexbox on an element?",
+      "options": {
+        "A": "display: block",
+        "B": "display: container",
+        "C": "display: flex",
+        "D": "display: inline-flex",
+        "E": "flex: yes"
+      },
+      "answer": "C",
+      "answer_text": "display: flex"
+    },
+    {
+      "id": 31,
+      "section": "РО 6.1",
+      "question": "What does justify-content control?",
+      "options": {
+        "A": "Font weight",
+        "B": "Vertical alignment",
+        "C": "Alignment along main axis",
+        "D": "Alignment along cross axis",
+        "E": "Border spacing"
+      },
+      "answer": "C",
+      "answer_text": "Alignment along main axis"
+    },
+    {
+      "id": 32,
+      "section": "РО 6.1",
+      "question": "Which property sets the direction of flex items?",
+      "options": {
+        "A": "flex-way",
+        "B": "flex-dir",
+        "C": "direction",
+        "D": "flex-direction",
+        "E": "flex-position"
+      },
+      "answer": "D",
+      "answer_text": "flex-direction"
+    },
+    {
+      "id": 33,
+      "section": "РО 6.1",
+      "question": "Which CSS property creates a grid container?",
+      "options": {
+        "A": "display: table",
+        "B": "layout: grid",
+        "C": "display: grid",
+        "D": "container: grid",
+        "E": "grid: true"
+      },
+      "answer": "C",
+      "answer_text": "display: grid"
+    },
+    {
+      "id": 34,
+      "section": "РО 6.1",
+      "question": "How do you set the number of grid columns?",
+      "options": {
+        "A": "grid-columns",
+        "B": "grid-template-columns",
+        "C": "columns",
+        "D": "grid-cols",
+        "E": "template-grid"
+      },
+      "answer": "B",
+      "answer_text": "grid-template-columns"
+    },
+    {
+      "id": 35,
+      "section": "РО 6.1",
+      "question": "What does margin: 0 auto do?",
+      "options": {
+        "A": "Removes margins",
+        "B": "Centers horizontally",
+        "C": "Creates max width",
+        "D": "Centers vertically",
+        "E": "Removes padding"
+      },
+      "answer": "B",
+      "answer_text": "Centers horizontally"
+    },
+    {
+      "id": 36,
+      "section": "РО 6.1",
+      "question": "Which property rounds corners?",
+      "options": {
+        "A": "corner",
+        "B": "border",
+        "C": "radius",
+        "D": "round",
+        "E": "border-radius"
+      },
+      "answer": "E",
+      "answer_text": "border-radius"
+    },
+    {
+      "id": 37,
+      "section": "РО 6.1",
+      "question": "Which property hides an element but keeps the space?",
+      "options": {
+        "A": "display: none",
+        "B": "visibility: hidden",
+        "C": "opacity: 0",
+        "D": "hidden: true",
+        "E": "show: false"
+      },
+      "answer": "B",
+      "answer_text": "visibility: hidden"
+    },
+    {
+      "id": 38,
+      "section": "РО 6.1",
+      "question": "Which property sets text to uppercase?",
+      "options": {
+        "A": "text-up",
+        "B": "font-case",
+        "C": "text-transform: uppercase",
+        "D": "text-ready",
+        "E": "case-change"
+      },
+      "answer": "C",
+      "answer_text": "text-transform: uppercase"
+    },
+    {
+      "id": 39,
+      "section": "РО 6.1",
+      "question": "Which property creates a shadow around an element?",
+      "options": {
+        "A": "shadow",
+        "B": "box-shadow",
+        "C": "element-shadow",
+        "D": "shadow-box",
+        "E": "drop-shadow"
+      },
+      "answer": "B",
+      "answer_text": "box-shadow"
+    },
+    {
+      "id": 40,
+      "section": "РО 6.1",
+      "question": "What does position: absolute do?",
+      "options": {
+        "A": "Fixes element to viewport",
+        "B": "Removes element",
+        "C": "Positions relative to nearest positioned parent",
+        "D": "Centers element",
+        "E": "Adds animation"
+      },
+      "answer": "C",
+      "answer_text": "Positions relative to nearest positioned parent"
+    },
+    {
+      "id": 41,
+      "section": "РО 6.1",
+      "question": "Which value places an element relative to the viewport?",
+      "options": {
+        "A": "absolute",
+        "B": "static",
+        "C": "fixed",
+        "D": "relative",
+        "E": "sticky"
+      },
+      "answer": "C",
+      "answer_text": "fixed"
+    },
+    {
+      "id": 42,
+      "section": "РО 6.1",
+      "question": "Which property changes the size of text?",
+      "options": {
+        "A": "size",
+        "B": "font-size",
+        "C": "text-size",
+        "D": "scale-text",
+        "E": "text-font"
+      },
+      "answer": "B",
+      "answer_text": "font-size"
+    },
+    {
+      "id": 43,
+      "section": "РО 6.1",
+      "question": "Which property adds space inside an element?",
+      "options": {
+        "A": "margin",
+        "B": "spacing",
+        "C": "border",
+        "D": "padding",
+        "E": "inset"
+      },
+      "answer": "D",
+      "answer_text": "padding"
+    },
+    {
+      "id": 44,
+      "section": "РО 6.1",
+      "question": "Which property adds space outside an element?",
+      "options": {
+        "A": "padding",
+        "B": "margin",
+        "C": "border-space",
+        "D": "outer-space",
+        "E": "gap"
+      },
+      "answer": "B",
+      "answer_text": "margin"
+    },
+    {
+      "id": 45,
+      "section": "РО 6.1",
+      "question": "Which CSS function is used for transformations?",
+      "options": {
+        "A": "move()",
+        "B": "rotate()",
+        "C": "transform",
+        "D": "animate",
+        "E": "transition"
+      },
+      "answer": "C",
+      "answer_text": "transform"
+    },
+    {
+      "id": 46,
+      "section": "РО 6.1",
+      "question": "Which rule imports a CSS file inside another CSS file?",
+      "options": {
+        "A": "@style",
+        "B": "@css",
+        "C": "@include",
+        "D": "@import",
+        "E": "@file"
+      },
+      "answer": "D",
+      "answer_text": "@import"
+    },
+    {
+      "id": 47,
+      "section": "РО 6.1",
+      "question": "Which property controls animation duration?",
+      "options": {
+        "A": "transition-duration",
+        "B": "animation-time",
+        "C": "anim-duration",
+        "D": "animation-duration",
+        "E": "time-animation"
+      },
+      "answer": "D",
+      "answer_text": "animation-duration"
+    },
+    {
+      "id": 48,
+      "section": "РО 6.1",
+      "question": "Which unit is relative to the root font size?",
+      "options": {
+        "A": "px",
+        "B": "%",
+        "C": "em",
+        "D": "rem",
+        "E": "vh"
+      },
+      "answer": "D",
+      "answer_text": "rem"
+    },
+    {
+      "id": 49,
+      "section": "РО 6.1",
+      "question": "Which media query makes styles apply under 768px?",
+      "options": {
+        "A": "@media screen max-768",
+        "B": "@media (screen: 768px)",
+        "C": "@media (min-width: 768px)",
+        "D": "@media (max-width: 768px)",
+        "E": "@media width < 768"
+      },
+      "answer": "D",
+      "answer_text": "@media (max-width: 768px)"
+    },
+    {
+      "id": 50,
+      "section": "РО 6.1",
+      "question": "Which property creates a grid gap?",
+      "options": {
+        "A": "distance",
+        "B": "space",
+        "C": "grid-gap",
+        "D": "between",
+        "E": "gap-size"
+      },
+      "answer": "C",
+      "answer_text": "grid-gap"
+    },
+    {
+      "id": 51,
+      "section": "РО 6.1",
+      "question": "Which property controls item alignment along the cross axis in flexbox?",
+      "options": {
+        "A": "justify-content",
+        "B": "align-items",
+        "C": "align-content",
+        "D": "flex-align",
+        "E": "item-align"
+      },
+      "answer": "B",
+      "answer_text": "align-items"
+    },
+    {
+      "id": 52,
+      "section": "РО 6.1",
+      "question": "Which property makes a background image cover the container?",
+      "options": {
+        "A": "background-fill",
+        "B": "background-stretch",
+        "C": "background-size: cover",
+        "D": "bg-fit",
+        "E": "fill: cover"
+      },
+      "answer": "C",
+      "answer_text": "background-size: cover"
+    },
+    {
+      "id": 53,
+      "section": "РО 6.1",
+      "question": "Which property is used to create gradients?",
+      "options": {
+        "A": "background-gradient",
+        "B": "gradient()",
+        "C": "linear-gradient()",
+        "D": "bg-linear",
+        "E": "fill-gradient"
+      },
+      "answer": "C",
+      "answer_text": "linear-gradient()"
+    },
+    {
+      "id": 54,
+      "section": "РО 6.1",
+      "question": "Which value of display removes an element from the layout?",
+      "options": {
+        "A": "none",
+        "B": "hidden",
+        "C": "invisible",
+        "D": "off",
+        "E": "hide"
+      },
+      "answer": "A",
+      "answer_text": "none"
+    },
+    {
+      "id": 55,
+      "section": "РО 6.1",
+      "question": "Which is a valid CSS comment?",
+      "options": {
+        "A": "<!-- comment -->",
+        "B": "# comment",
+        "C": "// comment",
+        "D": "/* comment */",
+        "E": "comment"
+      },
+      "answer": "D",
+      "answer_text": "/* comment */"
+    },
+    {
+      "id": 56,
+      "section": "РО 6.1",
+      "question": "Which keyword declares a variable?",
+      "options": {
+        "A": "val",
+        "B": "let",
+        "C": "set",
+        "D": "def",
+        "E": "new"
+      },
+      "answer": "B",
+      "answer_text": "let"
+    },
+    {
+      "id": 57,
+      "section": "РО 6.1",
+      "question": "Which operator checks both value and type?",
+      "options": {
+        "A": "==",
+        "B": "=",
+        "C": "!=",
+        "D": "===",
+        "E": "<>"
+      },
+      "answer": "D",
+      "answer_text": "==="
+    },
+    {
+      "id": 58,
+      "section": "РО 6.1",
+      "question": "What will typeof \"123\" return?",
+      "options": {
+        "A": "number",
+        "B": "string",
+        "C": "text",
+        "D": "integer",
+        "E": "object"
+      },
+      "answer": "B",
+      "answer_text": "string"
+    },
+    {
+      "id": 59,
+      "section": "РО 6.1",
+      "question": "Which symbol begins a comment in JS?",
+      "options": {
+        "A": "#",
+        "B": "<!--",
+        "C": "//",
+        "D": "–",
+        "E": "%%"
+      },
+      "answer": "C",
+      "answer_text": "//"
+    },
+    {
+      "id": 60,
+      "section": "РО 6.1",
+      "question": "What does NaN mean?",
+      "options": {
+        "A": "Not a Number",
+        "B": "Null as Number",
+        "C": "No action needed",
+        "D": "Number and Null",
+        "E": "Negative integer"
+      },
+      "answer": "A",
+      "answer_text": "Not a Number"
+    },
+    {
+      "id": 61,
+      "section": "РО 6.1",
+      "question": "Which method prints to the console?",
+      "options": {
+        "A": "print()",
+        "B": "echo()",
+        "C": "write()",
+        "D": "console.log()",
+        "E": "show()"
+      },
+      "answer": "D",
+      "answer_text": "console.log()"
+    },
+    {
+      "id": 62,
+      "section": "РО 6.1",
+      "question": "What is the correct array syntax?",
+      "options": {
+        "A": "{1,2,3}",
+        "B": "1,2,3",
+        "C": "[1,2,3]",
+        "D": "<1,2,3>",
+        "E": "(1,2,3)"
+      },
+      "answer": "C",
+      "answer_text": "[1,2,3]"
+    },
+    {
+      "id": 63,
+      "section": "РО 6.1",
+      "question": "Which method adds an element to the end of an array?",
+      "options": {
+        "A": "push()",
+        "B": "add()",
+        "C": "append()",
+        "D": "insert()",
+        "E": "last()"
+      },
+      "answer": "A",
+      "answer_text": "push()"
+    },
+    {
+      "id": 64,
+      "section": "РО 6.1",
+      "question": "Which statement loops through items?",
+      "options": {
+        "A": "turn",
+        "B": "do",
+        "C": "repeat",
+        "D": "for",
+        "E": "next"
+      },
+      "answer": "D",
+      "answer_text": "for"
+    },
+    {
+      "id": 65,
+      "section": "РО 6.1",
+      "question": "What does DOM stand for?",
+      "options": {
+        "A": "Digital Object Model",
+        "B": "Document Object Model",
+        "C": "Document Oriented Module",
+        "D": "Data Object Method",
+        "E": "Dynamic Oriented Model"
+      },
+      "answer": "B",
+      "answer_text": "Document Object Model"
+    },
+    {
+      "id": 66,
+      "section": "РО 6.1",
+      "question": "How to select an element by ID?",
+      "options": {
+        "A": "getElement(id)",
+        "B": "selectId()",
+        "C": "query(#id)",
+        "D": "document.getElementById()",
+        "E": "document.id()"
+      },
+      "answer": "D",
+      "answer_text": "document.getElementById()"
+    },
+    {
+      "id": 67,
+      "section": "РО 6.1",
+      "question": "How to change HTML content using JS?",
+      "options": {
+        "A": "element.value",
+        "B": "element.innerHTML",
+        "C": "element.text",
+        "D": "element.update",
+        "E": "element.insert"
+      },
+      "answer": "B",
+      "answer_text": "element.innerHTML"
+    },
+    {
+      "id": 68,
+      "section": "РО 6.1",
+      "question": "Which event fires on button click?",
+      "options": {
+        "A": "press",
+        "B": "onpush",
+        "C": "click",
+        "D": "activate",
+        "E": "submit"
+      },
+      "answer": "C",
+      "answer_text": "click"
+    },
+    {
+      "id": 69,
+      "section": "РО 6.1",
+      "question": "How to convert string to number?",
+      "options": {
+        "A": "int()",
+        "B": "number()",
+        "C": "parseInt()",
+        "D": "strToNum()",
+        "E": "cast()"
+      },
+      "answer": "C",
+      "answer_text": "parseInt()"
+    },
+    {
+      "id": 70,
+      "section": "РО 6.1",
+      "question": "What keyword defines a function?",
+      "options": {
+        "A": "def",
+        "B": "fun",
+        "C": "func",
+        "D": "function",
+        "E": "method"
+      },
+      "answer": "D",
+      "answer_text": "function"
+    },
+    {
+      "id": 71,
+      "section": "РО 6.1",
+      "question": "Which operator is logical AND?",
+      "options": {
+        "A": "&&",
+        "B": "||",
+        "C": "AND",
+        "D": "&",
+        "E": "++"
+      },
+      "answer": "A",
+      "answer_text": "&&"
+    },
+    {
+      "id": 72,
+      "section": "РО 6.1",
+      "question": "What does return do?",
+      "options": {
+        "A": "Stops a loop",
+        "B": "Ends the function and sends a value",
+        "C": "Restarts code",
+        "D": "Declares variable",
+        "E": "Creates object"
+      },
+      "answer": "B",
+      "answer_text": "Ends the function and sends a value"
+    },
+    {
+      "id": 73,
+      "section": "РО 6.1",
+      "question": "Which is a primitive type?",
+      "options": {
+        "A": "array",
+        "B": "object",
+        "C": "string",
+        "D": "function",
+        "E": "DOM"
+      },
+      "answer": "C",
+      "answer_text": "string"
+    },
+    {
+      "id": 74,
+      "section": "РО 6.1",
+      "question": "What does JSON stand for?",
+      "options": {
+        "A": "Java Syntax Object Notation",
+        "B": "JavaScript Object Network",
+        "C": "JavaScript Object Notation",
+        "D": "Joined Syntax of Numbers",
+        "E": "JavaScript Oriented Notation"
+      },
+      "answer": "C",
+      "answer_text": "JavaScript Object Notation"
+    },
+    {
+      "id": 75,
+      "section": "РО 6.1",
+      "question": "How to fetch data from an API?",
+      "options": {
+        "A": "getApi()",
+        "B": "connect()",
+        "C": "fetch()",
+        "D": "load()",
+        "E": "apiLoad()"
+      },
+      "answer": "C",
+      "answer_text": "fetch()"
+    },
+    {
+      "id": 76,
+      "section": "РО 6.1",
+      "question": "Which method transforms JSON into JS object?",
+      "options": {
+        "A": "JSON.parse()",
+        "B": "JSON.toObject()",
+        "C": "JSON.stringify()",
+        "D": "JSON.convert()",
+        "E": "JSON.decode()"
+      },
+      "answer": "A",
+      "answer_text": "JSON.parse()"
+    },
+    {
+      "id": 77,
+      "section": "РО 6.1",
+      "question": "What is an object in JavaScript?",
+      "options": {
+        "A": "A number",
+        "B": "A function",
+        "C": "A collection of key-value pairs",
+        "D": "A string",
+        "E": "A server"
+      },
+      "answer": "C",
+      "answer_text": "A collection of key-value pairs"
+    },
+    {
+      "id": 78,
+      "section": "РО 6.1",
+      "question": "How to access object property?",
+      "options": {
+        "A": "obj->key",
+        "B": "obj[key]",
+        "C": "obj(key)",
+        "D": "obj/key",
+        "E": "key.obj"
+      },
+      "answer": "B",
+      "answer_text": "obj[key]"
+    },
+    {
+      "id": 79,
+      "section": "РО 6.1",
+      "question": "Which loop runs at least once?",
+      "options": {
+        "A": "for",
+        "B": "foreach",
+        "C": "while",
+        "D": "do…while",
+        "E": "map"
+      },
+      "answer": "D",
+      "answer_text": "do…while"
+    },
+    {
+      "id": 80,
+      "section": "РО 6.1",
+      "question": "What is undefined?",
+      "options": {
+        "A": "Missing value",
+        "B": "Invalid number",
+        "C": "A command",
+        "D": "String type",
+        "E": "False output"
+      },
+      "answer": "A",
+      "answer_text": "Missing value"
+    },
+    {
+      "id": 81,
+      "section": "РО 6.1",
+      "question": "Which method removes the last element from array?",
+      "options": {
+        "A": "pull()",
+        "B": "pop()",
+        "C": "removeLast()",
+        "D": "delete()",
+        "E": "cut()"
+      },
+      "answer": "B",
+      "answer_text": "pop()"
+    },
+    {
+      "id": 82,
+      "section": "РО 6.1",
+      "question": "What will \"5\" + 2 return?",
+      "options": {
+        "A": "7",
+        "B": "5",
+        "C": "52",
+        "D": "Error",
+        "E": "NaN"
+      },
+      "answer": "C",
+      "answer_text": "52"
+    },
+    {
+      "id": 83,
+      "section": "РО 6.1",
+      "question": "Which operator increments value?",
+      "options": {
+        "A": "+++",
+        "B": "++",
+        "C": "+=+",
+        "D": "add",
+        "E": "inc"
+      },
+      "answer": "A",
+      "answer_text": "+++"
+    },
+    {
+      "id": 84,
+      "section": "РО 6.1",
+      "question": "Math.random() returns:",
+      "options": {
+        "A": "integer",
+        "B": "boolean",
+        "C": "string",
+        "D": "number between 0–1",
+        "E": "object"
+      },
+      "answer": "D",
+      "answer_text": "number between 0–1"
+    },
+    {
+      "id": 85,
+      "section": "РО 6.1",
+      "question": "Which keyword creates a constant?",
+      "options": {
+        "A": "static",
+        "B": "let",
+        "C": "const",
+        "D": "fix",
+        "E": "var"
+      },
+      "answer": "C",
+      "answer_text": "const"
+    },
+    {
+      "id": 86,
+      "section": "РО 6.1",
+      "question": "Which method adds a class to an element?",
+      "options": {
+        "A": "addClass()",
+        "B": "style.add",
+        "C": "classList.add()",
+        "D": "class()",
+        "E": "setClass()"
+      },
+      "answer": "C",
+      "answer_text": "classList.add()"
+    },
+    {
+      "id": 87,
+      "section": "РО 6.1",
+      "question": "Which event is fired when the page loads?",
+      "options": {
+        "A": "open",
+        "B": "appear",
+        "C": "onload",
+        "D": "ready",
+        "E": "start"
+      },
+      "answer": "C",
+      "answer_text": "onload"
+    },
+    {
+      "id": 88,
+      "section": "РО 6.1",
+      "question": "How to prevent form submission?",
+      "options": {
+        "A": "stop()",
+        "B": "cancel()",
+        "C": "preventDefault()",
+        "D": "end()",
+        "E": "stopAction()"
+      },
+      "answer": "C",
+      "answer_text": "preventDefault()"
+    },
+    {
+      "id": 89,
+      "section": "РО 6.1",
+      "question": "Which is a correct event listener?",
+      "options": {
+        "A": "element.on(“click”, fn)",
+        "B": "addEvent(click, fn)",
+        "C": "element.addEventListener(“click”, fn)",
+        "D": "event.call(click, fn)",
+        "E": "onClick(fn)"
+      },
+      "answer": "C",
+      "answer_text": "element.addEventListener(“click”, fn)"
+    },
+    {
+      "id": 90,
+      "section": "РО 6.1",
+      "question": "What is a callback?",
+      "options": {
+        "A": "A function call",
+        "B": "A delayed function",
+        "C": "A function passed as argument",
+        "D": "A loop",
+        "E": "A closure"
+      },
+      "answer": "C",
+      "answer_text": "A function passed as argument"
+    },
+    {
+      "id": 91,
+      "section": "РО 6.1",
+      "question": "Which keyword handles errors?",
+      "options": {
+        "A": "fix",
+        "B": "catch",
+        "C": "error",
+        "D": "rescue",
+        "E": "guard"
+      },
+      "answer": "B",
+      "answer_text": "catch"
+    },
+    {
+      "id": 92,
+      "section": "РО 6.1",
+      "question": "How to delay code execution?",
+      "options": {
+        "A": "wait()",
+        "B": "pause()",
+        "C": "setTimeout()",
+        "D": "timeout()",
+        "E": "delay()"
+      },
+      "answer": "C",
+      "answer_text": "setTimeout()"
+    },
+    {
+      "id": 93,
+      "section": "РО 6.1",
+      "question": "What does localStorage store?",
+      "options": {
+        "A": "Temporary memory",
+        "B": "Data that disappears on refresh",
+        "C": "Persistent key-value data",
+        "D": "Browser history",
+        "E": "Cookies only"
+      },
+      "answer": "C",
+      "answer_text": "Persistent key-value data"
+    },
+    {
+      "id": 94,
+      "section": "РО 6.1",
+      "question": "How to get today’s date?",
+      "options": {
+        "A": "date.now()",
+        "B": "Date.today()",
+        "C": "new Date()",
+        "D": "now()",
+        "E": "today()"
+      },
+      "answer": "C",
+      "answer_text": "new Date()"
+    },
+    {
+      "id": 95,
+      "section": "РО 6.1",
+      "question": "What is DOM manipulation?",
+      "options": {
+        "A": "Editing CSS only",
+        "B": "Changing server data",
+        "C": "Changing HTML structure dynamically",
+        "D": "Creating databases",
+        "E": "Connecting APIs"
+      },
+      "answer": "C",
+      "answer_text": "Changing HTML structure dynamically"
+    },
+    {
+      "id": 96,
+      "section": "РО 6.1",
+      "question": "Which method selects the first matching element?",
+      "options": {
+        "A": "querySelector()",
+        "B": "getElement()",
+        "C": "select()",
+        "D": "find()",
+        "E": "getItem()"
+      },
+      "answer": "A",
+      "answer_text": "querySelector()"
+    },
+    {
+      "id": 97,
+      "section": "РО 6.1",
+      "question": "What does innerText do?",
+      "options": {
+        "A": "Sets HTML",
+        "B": "Sets visible text",
+        "C": "Adds attribute",
+        "D": "Sets style",
+        "E": "Removes text"
+      },
+      "answer": "B",
+      "answer_text": "Sets visible text"
+    },
+    {
+      "id": 98,
+      "section": "РО 6.1",
+      "question": "How to add a new element to DOM?",
+      "options": {
+        "A": "addNode()",
+        "B": "createElement()",
+        "C": "newDom()",
+        "D": "make()",
+        "E": "append()"
+      },
+      "answer": "B",
+      "answer_text": "createElement()"
+    },
+    {
+      "id": 99,
+      "section": "РО 6.1",
+      "question": "What is API?",
+      "options": {
+        "A": "Application Programming Interface",
+        "B": "Advanced Performance Interaction",
+        "C": "Active Program Integration",
+        "D": "Automated Programming Input",
+        "E": "Application Page Index"
+      },
+      "answer": "A",
+      "answer_text": "Application Programming Interface"
+    },
+    {
+      "id": 100,
+      "section": "РО 6.1",
+      "question": "Which response type is returned by APIs most often?",
+      "options": {
+        "A": "HTML",
+        "B": "XML",
+        "C": "JSON",
+        "D": "DOCX",
+        "E": "TXT"
+      },
+      "answer": "C",
+      "answer_text": "JSON"
+    },
+    {
+      "id": 101,
+      "section": "РО 6.1",
+      "question": "How to catch fetch errors?",
+      "options": {
+        "A": ".error()",
+        "B": ".onCatch()",
+        "C": ".catch()",
+        "D": ".fail()",
+        "E": ".exception()"
+      },
+      "answer": "C",
+      "answer_text": ".catch()"
+    },
+    {
+      "id": 102,
+      "section": "РО 6.1",
+      "question": "What is a Promise?",
+      "options": {
+        "A": "A loop",
+        "B": "A server",
+        "C": "A future value",
+        "D": "A DOM element",
+        "E": "A number type"
+      },
+      "answer": "C",
+      "answer_text": "A future value"
+    },
+    {
+      "id": 103,
+      "section": "РО 6.1",
+      "question": "Which symbol creates template literals?",
+      "options": {
+        "A": "’ ’",
+        "B": "“ “",
+        "C": "` `",
+        "D": "~ ~",
+        "E": "(# #)"
+      },
+      "answer": "C",
+      "answer_text": "` `"
+    },
+    {
+      "id": 104,
+      "section": "РО 6.1",
+      "question": "What does async mean?",
+      "options": {
+        "A": "Synchronous code",
+        "B": "Delayed loading",
+        "C": "Function returns a promise",
+        "D": "Code stops fully",
+        "E": "Function never returns"
+      },
+      "answer": "C",
+      "answer_text": "Function returns a promise"
+    },
+    {
+      "id": 105,
+      "section": "РО 6.1",
+      "question": "Which method replaces part of a string?",
+      "options": {
+        "A": "change()",
+        "B": "fix()",
+        "C": "replace()",
+        "D": "edit()",
+        "E": "splice()"
+      },
+      "answer": "C",
+      "answer_text": "replace()"
+    },
+    {
+      "id": 106,
+      "section": "РО 6.1",
+      "question": "Which array method creates a new array?",
+      "options": {
+        "A": "push()",
+        "B": "pop()",
+        "C": "shift()",
+        "D": "map()",
+        "E": "delete()"
+      },
+      "answer": "D",
+      "answer_text": "map()"
+    },
+    {
+      "id": 107,
+      "section": "РО 6.1",
+      "question": "What does event.target refer to?",
+      "options": {
+        "A": "The event listener",
+        "B": "The clicked element",
+        "C": "The parent element",
+        "D": "The CSS selector",
+        "E": "The script"
+      },
+      "answer": "B",
+      "answer_text": "The clicked element"
+    },
+    {
+      "id": 108,
+      "section": "РО 6.1",
+      "question": "How to remove a class?",
+      "options": {
+        "A": "classList.delete()",
+        "B": "removeClass()",
+        "C": "classList.remove()",
+        "D": "classRemove()",
+        "E": "noClass()"
+      },
+      "answer": "C",
+      "answer_text": "classList.remove()"
+    },
+    {
+      "id": 109,
+      "section": "РО 6.1",
+      "question": "How to scroll to top?",
+      "options": {
+        "A": "scroll(0)",
+        "B": "goTop()",
+        "C": "window.scrollTo(0,0)",
+        "D": "window.up()",
+        "E": "screen.top()"
+      },
+      "answer": "C",
+      "answer_text": "window.scrollTo(0,0)"
+    },
+    {
+      "id": 110,
+      "section": "РО 6.1",
+      "question": "How to detect screen width?",
+      "options": {
+        "A": "window.size",
+        "B": "screen.max",
+        "C": "window.innerWidth",
+        "D": "height()",
+        "E": "screen.left"
+      },
+      "answer": "C",
+      "answer_text": "window.innerWidth"
+    },
+    {
+      "id": 111,
+      "section": "РО 6.1",
+      "question": "Which Bootstrap class creates a row?",
+      "options": {
+        "A": ".line",
+        "B": ".row",
+        "C": ".column",
+        "D": ".grid-row",
+        "E": ".flex-row"
+      },
+      "answer": "B",
+      "answer_text": ".row"
+    },
+    {
+      "id": 112,
+      "section": "РО 6.1",
+      "question": "Bootstrap container class?",
+      "options": {
+        "A": ".block",
+        "B": ".wrap",
+        "C": ".container",
+        "D": ".center",
+        "E": ".box"
+      },
+      "answer": "C",
+      "answer_text": ".container"
+    },
+    {
+      "id": 113,
+      "section": "РО 6.1",
+      "question": "Which class makes a button primary?",
+      "options": {
+        "A": ".btn-main",
+        "B": ".btn-primary",
+        "C": ".button-primary",
+        "D": ".btn-blue",
+        "E": ".btn-main"
+      },
+      "answer": "B",
+      "answer_text": ".btn-primary"
+    },
+    {
+      "id": 114,
+      "section": "РО 6.1",
+      "question": "What is responsive design?",
+      "options": {
+        "A": "Faster page",
+        "B": "Mobile-friendly adaptation",
+        "C": "Heavy animations",
+        "D": "Server optimization",
+        "E": "SEO improvement"
+      },
+      "answer": "B",
+      "answer_text": "Mobile-friendly adaptation"
+    },
+    {
+      "id": 115,
+      "section": "РО 6.1",
+      "question": "Which unit is relative to viewport width?",
+      "options": {
+        "A": "px",
+        "B": "em",
+        "C": "vh",
+        "D": "rem",
+        "E": "vw"
+      },
+      "answer": "E",
+      "answer_text": "vw"
+    },
+    {
+      "id": 116,
+      "section": "РО 6.1",
+      "question": "Which Figma tool creates shapes?",
+      "options": {
+        "A": "Hand",
+        "B": "Frame",
+        "C": "Shape",
+        "D": "Move",
+        "E": "Vector"
+      },
+      "answer": "C",
+      "answer_text": "Shape"
+    },
+    {
+      "id": 117,
+      "section": "РО 6.1",
+      "question": "What is a wireframe?",
+      "options": {
+        "A": "Finished design",
+        "B": "Raw sketch of layout",
+        "C": "Typography guide",
+        "D": "JS structure",
+        "E": "Final UI"
+      },
+      "answer": "B",
+      "answer_text": "Raw sketch of layout"
+    },
+    {
+      "id": 118,
+      "section": "РО 6.1",
+      "question": "What is a component in Figma?",
+      "options": {
+        "A": "Image",
+        "B": "CSS class",
+        "C": "Reusable UI element",
+        "D": "Icon only",
+        "E": "Animation file"
+      },
+      "answer": "C",
+      "answer_text": "Reusable UI element"
+    },
+    {
+      "id": 119,
+      "section": "РО 6.1",
+      "question": "Which breakpoint is typical for desktops?",
+      "options": {
+        "A": "320px",
+        "B": "480px",
+        "C": "768px",
+        "D": "1024px",
+        "E": "200px"
+      },
+      "answer": "D",
+      "answer_text": "1024px"
+    },
+    {
+      "id": 120,
+      "section": "РО 6.1",
+      "question": "What does mobile-first mean?",
+      "options": {
+        "A": "Start from desktop",
+        "B": "Start from mobile layouts",
+        "C": "Only mobile supported",
+        "D": "Remove desktop design",
+        "E": "Focus on SEO"
+      },
+      "answer": "B",
+      "answer_text": "Start from mobile layouts"
+    },
+    {
+      "id": 121,
+      "section": "РО 6.1",
+      "question": "What is a mockup?",
+      "options": {
+        "A": "Database model",
+        "B": "Full visual design",
+        "C": "Text-only plan",
+        "D": "Code template",
+        "E": "API endpoint"
+      },
+      "answer": "B",
+      "answer_text": "Full visual design"
+    },
+    {
+      "id": 122,
+      "section": "РО 6.1",
+      "question": "Which CSS makes text responsive?",
+      "options": {
+        "A": "font-size: static",
+        "B": "font-size: px",
+        "C": "clamp()",
+        "D": "bigger()",
+        "E": "text-auto"
+      },
+      "answer": "C",
+      "answer_text": "clamp()"
+    },
+    {
+      "id": 123,
+      "section": "РО 6.1",
+      "question": "Which property controls image scaling?",
+      "options": {
+        "A": "image-fit",
+        "B": "fit-img",
+        "C": "object-fit",
+        "D": "img-size",
+        "E": "object-position"
+      },
+      "answer": "C",
+      "answer_text": "object-fit"
+    },
+    {
+      "id": 124,
+      "section": "РО 6.1",
+      "question": "UX stands for:",
+      "options": {
+        "A": "User Extra",
+        "B": "User Explorer",
+        "C": "User Experience",
+        "D": "Universal Exchange",
+        "E": "User XML"
+      },
+      "answer": "C",
+      "answer_text": "User Experience"
+    },
+    {
+      "id": 125,
+      "section": "РО 6.1",
+      "question": "UI stands for:",
+      "options": {
+        "A": "User Interaction",
+        "B": "Universal Internet",
+        "C": "User Interface",
+        "D": "Under Interface",
+        "E": "Utility Input"
+      },
+      "answer": "C",
+      "answer_text": "User Interface"
+    },
+    {
+      "id": 126,
+      "section": "РО 6.1",
+      "question": "Which command initializes a Git repository?",
+      "options": {
+        "A": "git start",
+        "B": "git make",
+        "C": "git init",
+        "D": "git project",
+        "E": "git repo"
+      },
+      "answer": "C",
+      "answer_text": "git init"
+    },
+    {
+      "id": 127,
+      "section": "РО 6.1",
+      "question": "Which command shows repository status?",
+      "options": {
+        "A": "git track",
+        "B": "git check",
+        "C": "git status",
+        "D": "git scan",
+        "E": "git log"
+      },
+      "answer": "C",
+      "answer_text": "git status"
+    },
+    {
+      "id": 128,
+      "section": "РО 6.1",
+      "question": "Which command adds files to staging?",
+      "options": {
+        "A": "git include",
+        "B": "git add",
+        "C": "git stage",
+        "D": "git commit-add",
+        "E": "git push-add"
+      },
+      "answer": "B",
+      "answer_text": "git add"
+    },
+    {
+      "id": 129,
+      "section": "РО 6.1",
+      "question": "Which command saves changes with a message?",
+      "options": {
+        "A": "git save",
+        "B": "git store",
+        "C": "git commit -m",
+        "D": "git push -m",
+        "E": "git log -m"
+      },
+      "answer": "C",
+      "answer_text": "git commit -m"
+    },
+    {
+      "id": 130,
+      "section": "РО 6.1",
+      "question": "Which command uploads changes to GitHub?",
+      "options": {
+        "A": "git upload",
+        "B": "git send",
+        "C": "git push",
+        "D": "git export",
+        "E": "git forward"
+      },
+      "answer": "C",
+      "answer_text": "git push"
+    },
+    {
+      "id": 131,
+      "section": "РО 6.1",
+      "question": "What is GitHub Pages used for?",
+      "options": {
+        "A": "Only images",
+        "B": "Database hosting",
+        "C": "Free static website hosting",
+        "D": "Cloud backups",
+        "E": "Testing JS only"
+      },
+      "answer": "C",
+      "answer_text": "Free static website hosting"
+    },
+    {
+      "id": 132,
+      "section": "РО 6.1",
+      "question": "Which file contains project dependencies?",
+      "options": {
+        "A": "package.txt",
+        "B": "package.json",
+        "C": "node.config",
+        "D": "app.js",
+        "E": "json.lock"
+      },
+      "answer": "B",
+      "answer_text": "package.json"
+    },
+    {
+      "id": 133,
+      "section": "РО 6.1",
+      "question": "What does minification do?",
+      "options": {
+        "A": "Makes code longer",
+        "B": "Beautifies code",
+        "C": "Removes spaces/comments to reduce size",
+        "D": "Adds comments",
+        "E": "Increases CPU load"
+      },
+      "answer": "C",
+      "answer_text": "Removes spaces/comments to reduce size"
+    },
+    {
+      "id": 134,
+      "section": "РО 6.1",
+      "question": "Lighthouse is a tool for:",
+      "options": {
+        "A": "Creating websites",
+        "B": "Hosting",
+        "C": "Performance auditing",
+        "D": "DNS management",
+        "E": "Antivirus"
+      },
+      "answer": "C",
+      "answer_text": "Performance auditing"
+    },
+    {
+      "id": 135,
+      "section": "РО 6.1",
+      "question": "What improves page speed?",
+      "options": {
+        "A": "Large images",
+        "B": "Unminified JS",
+        "C": "Caching",
+        "D": "Many fonts",
+        "E": "Heavy animations"
+      },
+      "answer": "C",
+      "answer_text": "Caching"
+    },
+    {
+      "id": 136,
+      "section": "РО 6.1",
+      "question": "Which image format is best optimized?",
+      "options": {
+        "A": "BMP",
+        "B": "TIFF",
+        "C": "WebP",
+        "D": "TGA",
+        "E": "RAW"
+      },
+      "answer": "C",
+      "answer_text": "WebP"
+    },
+    {
+      "id": 137,
+      "section": "РО 6.1",
+      "question": "What is SEO?",
+      "options": {
+        "A": "Secure Engine Optimization",
+        "B": "Search Engine Optimization",
+        "C": "System Engine Operation",
+        "D": "Search Endpoint Order",
+        "E": "Server Engine Operator"
+      },
+      "answer": "B",
+      "answer_text": "Search Engine Optimization"
+    },
+    {
+      "id": 138,
+      "section": "РО 6.1",
+      "question": "Which meta tag improves SEO?",
+      "options": {
+        "A": "<meta script>",
+        "B": "<meta user>",
+        "C": "<meta keywords>",
+        "D": "<meta debug>",
+        "E": "<meta style>"
+      },
+      "answer": "C",
+      "answer_text": "<meta keywords>"
+    },
+    {
+      "id": 139,
+      "section": "РО 6.1",
+      "question": "Which command installs project packages?",
+      "options": {
+        "A": "npm add",
+        "B": "npm run",
+        "C": "npm install",
+        "D": "npm start",
+        "E": "npm push"
+      },
+      "answer": "C",
+      "answer_text": "npm install"
+    },
+    {
+      "id": 140,
+      "section": "РО 6.1",
+      "question": "Which deployment platform hosts static websites for free?",
+      "options": {
+        "A": "MySQL",
+        "B": "Postman",
+        "C": "Netlify",
+        "D": "MongoDB",
+        "E": "Redis"
+      },
+      "answer": "C",
+      "answer_text": "Netlify"
+    },
+    {
+      "id": 141,
+      "section": "РО 6.2",
+      "question": "What is Django?",
+      "options": {
+        "A": "Python web framework",
+        "B": "Python library",
+        "C": "HTML library",
+        "D": "CSS framework",
+        "E": "CSS library"
+      },
+      "answer": "A",
+      "answer_text": "Python web framework"
+    },
+    {
+      "id": 142,
+      "section": "РО 6.2",
+      "question": "Django is written in which language?",
+      "options": {
+        "A": "Java",
+        "B": "C++",
+        "C": "JavaScript",
+        "D": "Python",
+        "E": "PHP"
+      },
+      "answer": "D",
+      "answer_text": "Python"
+    },
+    {
+      "id": 143,
+      "section": "РО 6.2",
+      "question": "Which architecture does Django follow?",
+      "options": {
+        "A": "MVC",
+        "B": "MVP",
+        "C": "MVVM",
+        "D": "MVT",
+        "E": "MVU"
+      },
+      "answer": "D",
+      "answer_text": "MVT"
+    },
+    {
+      "id": 144,
+      "section": "РО 6.2",
+      "question": "Which file contains Django project settings?",
+      "options": {
+        "A": "urls.py",
+        "B": "views.py",
+        "C": "models.py",
+        "D": "manage.py",
+        "E": "settings.py"
+      },
+      "answer": "E",
+      "answer_text": "settings.py"
+    },
+    {
+      "id": 145,
+      "section": "РО 6.2",
+      "question": "Which command creates a new Django project?",
+      "options": {
+        "A": "django start",
+        "B": "django new",
+        "C": "startproject",
+        "D": "django-admin startproject",
+        "E": "django create"
+      },
+      "answer": "D",
+      "answer_text": "django-admin startproject"
+    },
+    {
+      "id": 146,
+      "section": "РО 6.2",
+      "question": "Which command creates a new Django app?",
+      "options": {
+        "A": "django newapp",
+        "B": "django startapp",
+        "C": "python manage.py startapp",
+        "D": "python django app",
+        "E": "manage.py new"
+      },
+      "answer": "C",
+      "answer_text": "python manage.py startapp"
+    },
+    {
+      "id": 147,
+      "section": "РО 6.2",
+      "question": "Which file defines URL routes?",
+      "options": {
+        "A": "views.py",
+        "B": "models.py",
+        "C": "admin.py",
+        "D": "urls.py",
+        "E": "settings.py"
+      },
+      "answer": "D",
+      "answer_text": "urls.py"
+    },
+    {
+      "id": 148,
+      "section": "РО 6.2",
+      "question": "Which file contains database models?",
+      "options": {
+        "A": "views.py",
+        "B": "models.py",
+        "C": "urls.py",
+        "D": "admin.py",
+        "E": "forms.py"
+      },
+      "answer": "B",
+      "answer_text": "models.py"
+    },
+    {
+      "id": 149,
+      "section": "РО 6.2",
+      "question": "Which database is used by default in Django?",
+      "options": {
+        "A": "MySQL",
+        "B": "PostgreSQL",
+        "C": "Oracle",
+        "D": "MongoDB",
+        "E": "SQLite"
+      },
+      "answer": "E",
+      "answer_text": "SQLite"
+    },
+    {
+      "id": 150,
+      "section": "РО 6.2",
+      "question": "Which command runs the Django development server?",
+      "options": {
+        "A": "django run",
+        "B": "start server",
+        "C": "django server",
+        "D": "python manage.py runserver",
+        "E": "python django start"
+      },
+      "answer": "D",
+      "answer_text": "python manage.py runserver"
+    },
+    {
+      "id": 151,
+      "section": "РО 6.2",
+      "question": "Which file handles HTTP requests?",
+      "options": {
+        "A": "models.py",
+        "B": "views.py",
+        "C": "admin.py",
+        "D": "settings.py",
+        "E": "urls.py"
+      },
+      "answer": "B",
+      "answer_text": "views.py"
+    },
+    {
+      "id": 152,
+      "section": "РО 6.2",
+      "question": "What is a Django app?",
+      "options": {
+        "A": "A database",
+        "B": "A server",
+        "C": "A reusable module",
+        "D": "A frontend framework",
+        "E": "A CSS file"
+      },
+      "answer": "C",
+      "answer_text": "A reusable module"
+    },
+    {
+      "id": 153,
+      "section": "РО 6.2",
+      "question": "Which Django feature handles user authentication?",
+      "options": {
+        "A": "django.forms",
+        "B": "django.urls",
+        "C": "django.contrib.auth",
+        "D": "django.db",
+        "E": "django.http"
+      },
+      "answer": "C",
+      "answer_text": "django.contrib.auth"
+    },
+    {
+      "id": 154,
+      "section": "РО 6.2",
+      "question": "What does ORM stand for?",
+      "options": {
+        "A": "Object Request Model",
+        "B": "Online Resource Manager",
+        "C": "Object Relational Mapping",
+        "D": "Open Relation Model",
+        "E": "Object Runtime Module"
+      },
+      "answer": "C",
+      "answer_text": "Object Relational Mapping"
+    },
+    {
+      "id": 155,
+      "section": "РО 6.2",
+      "question": "Django ORM is used to work with:",
+      "options": {
+        "A": "HTML",
+        "B": "CSS",
+        "C": "JavaScript",
+        "D": "APIs",
+        "E": "Databases"
+      },
+      "answer": "E",
+      "answer_text": "Databases"
+    },
+    {
+      "id": 156,
+      "section": "РО 6.2",
+      "question": "Which command creates database tables?",
+      "options": {
+        "A": "migrate db",
+        "B": "create db",
+        "C": "makedb",
+        "D": "python manage.py migrate",
+        "E": "python db create"
+      },
+      "answer": "D",
+      "answer_text": "python manage.py migrate"
+    },
+    {
+      "id": 157,
+      "section": "РО 6.2",
+      "question": "Which command prepares migrations?",
+      "options": {
+        "A": "migrate",
+        "B": "makemigrations",
+        "C": "startmigrate",
+        "D": "createmigrate",
+        "E": "dbmigrate"
+      },
+      "answer": "B",
+      "answer_text": "makemigrations"
+    },
+    {
+      "id": 158,
+      "section": "РО 6.2",
+      "question": "Which file registers models in admin panel?",
+      "options": {
+        "A": "views.py",
+        "B": "models.py",
+        "C": "admin.py",
+        "D": "urls.py",
+        "E": "settings.py"
+      },
+      "answer": "C",
+      "answer_text": "admin.py"
+    },
+    {
+      "id": 159,
+      "section": "РО 6.2",
+      "question": "Django admin panel is available by default at:",
+      "options": {
+        "A": "/login",
+        "B": "/panel",
+        "C": "/dashboard",
+        "D": "/control",
+        "E": "/admin"
+      },
+      "answer": "E",
+      "answer_text": "/admin"
+    },
+    {
+      "id": 160,
+      "section": "РО 6.2",
+      "question": "Which command creates a superuser?",
+      "options": {
+        "A": "createsuper",
+        "B": "adminuser",
+        "C": "python manage.py createsuperuser",
+        "D": "makeadmin",
+        "E": "superuser create"
+      },
+      "answer": "C",
+      "answer_text": "python manage.py createsuperuser"
+    },
+    {
+      "id": 161,
+      "section": "РО 6.2",
+      "question": "Which template engine is used by Django by default?",
+      "options": {
+        "A": "Jinja2",
+        "B": "Blade",
+        "C": "Twig",
+        "D": "Smarty",
+        "E": "Django Template Language"
+      },
+      "answer": "E",
+      "answer_text": "Django Template Language"
+    },
+    {
+      "id": 162,
+      "section": "РО 6.2",
+      "question": "Templates in Django are used for:",
+      "options": {
+        "A": "Database",
+        "B": "Backend logic",
+        "C": "API calls",
+        "D": "HTML rendering",
+        "E": "CSS styling"
+      },
+      "answer": "D",
+      "answer_text": "HTML rendering"
+    },
+    {
+      "id": 163,
+      "section": "РО 6.2",
+      "question": "Which file defines installed apps?",
+      "options": {
+        "A": "urls.py",
+        "B": "admin.py",
+        "C": "models.py",
+        "D": "manage.py",
+        "E": "settings.py"
+      },
+      "answer": "E",
+      "answer_text": "settings.py"
+    },
+    {
+      "id": 164,
+      "section": "РО 6.2",
+      "question": "What does manage.py do?",
+      "options": {
+        "A": "Starts database",
+        "B": "Runs frontend",
+        "C": "Manages Django commands",
+        "D": "Handles CSS",
+        "E": "Creates HTML"
+      },
+      "answer": "C",
+      "answer_text": "Manages Django commands"
+    },
+    {
+      "id": 165,
+      "section": "РО 6.2",
+      "question": "Django is mainly used for:",
+      "options": {
+        "A": "Mobile apps",
+        "B": "Game development",
+        "C": "Desktop apps",
+        "D": "Web development",
+        "E": "OS development"
+      },
+      "answer": "D",
+      "answer_text": "Web development"
+    },
+    {
+      "id": 166,
+      "section": "РО 6.2",
+      "question": "Which HTTP method is used to get data?",
+      "options": {
+        "A": "PUSH",
+        "B": "DELETE",
+        "C": "UPDATE",
+        "D": "GET",
+        "E": "PATCH"
+      },
+      "answer": "D",
+      "answer_text": "GET"
+    },
+    {
+      "id": 167,
+      "section": "РО 6.2",
+      "question": "Which HTTP method sends data to server?",
+      "options": {
+        "A": "READ",
+        "B": "POST",
+        "C": "FETCH",
+        "D": "GET",
+        "E": "SEND"
+      },
+      "answer": "B",
+      "answer_text": "POST"
+    },
+    {
+      "id": 168,
+      "section": "РО 6.2",
+      "question": "Which Django object represents a request?",
+      "options": {
+        "A": "Response",
+        "B": "Server",
+        "C": "Browser",
+        "D": "HttpRequest",
+        "E": "HttpServer"
+      },
+      "answer": "D",
+      "answer_text": "HttpRequest"
+    },
+    {
+      "id": 169,
+      "section": "РО 6.2",
+      "question": "Which Django object sends data back to user?",
+      "options": {
+        "A": "HttpRequest",
+        "B": "Server",
+        "C": "HttpResponse",
+        "D": "Template",
+        "E": "Model"
+      },
+      "answer": "C",
+      "answer_text": "HttpResponse"
+    },
+    {
+      "id": 170,
+      "section": "РО 6.2",
+      "question": "Which command collects static files?",
+      "options": {
+        "A": "collect",
+        "B": "staticfiles",
+        "C": "static collect",
+        "D": "python manage.py collectstatic",
+        "E": "make static"
+      },
+      "answer": "D",
+      "answer_text": "python manage.py collectstatic"
+    },
+    {
+      "id": 171,
+      "section": "РО 6.2",
+      "question": "Static files include:",
+      "options": {
+        "A": "Python code",
+        "B": "Database",
+        "C": "CSS and JS files",
+        "D": "Models",
+        "E": "Views"
+      },
+      "answer": "C",
+      "answer_text": "CSS and JS files"
+    },
+    {
+      "id": 172,
+      "section": "РО 6.2",
+      "question": "Django middleware is used for:",
+      "options": {
+        "A": "Styling",
+        "B": "Database creation",
+        "C": "Template design",
+        "D": "Request and response processing",
+        "E": "Writing HTML"
+      },
+      "answer": "D",
+      "answer_text": "Request and response processing"
+    },
+    {
+      "id": 173,
+      "section": "РО 6.2",
+      "question": "Which file lists middleware?",
+      "options": {
+        "A": "urls.py",
+        "B": "models.py",
+        "C": "admin.py",
+        "D": "settings.py",
+        "E": "views.py"
+      },
+      "answer": "D",
+      "answer_text": "settings.py"
+    },
+    {
+      "id": 174,
+      "section": "РО 6.2",
+      "question": "Django supports REST APIs using:",
+      "options": {
+        "A": "Django Forms",
+        "B": "Django ORM",
+        "C": "Django REST Framework",
+        "D": "Django Admin",
+        "E": "Django Templates"
+      },
+      "answer": "C",
+      "answer_text": "Django REST Framework"
+    },
+    {
+      "id": 175,
+      "section": "РО 6.2",
+      "question": "Serializer in DRF is used for:",
+      "options": {
+        "A": "Styling pages",
+        "B": "Database connection",
+        "C": "Converting data to JSON",
+        "D": "Writing SQL",
+        "E": "Handling URLs"
+      },
+      "answer": "C",
+      "answer_text": "Converting data to JSON"
+    },
+    {
+      "id": 176,
+      "section": "РО 6.2",
+      "question": "Which file defines app configuration?",
+      "options": {
+        "A": "views.py",
+        "B": "models.py",
+        "C": "urls.py",
+        "D": "apps.py",
+        "E": "admin.py"
+      },
+      "answer": "D",
+      "answer_text": "apps.py"
+    },
+    {
+      "id": 177,
+      "section": "РО 6.2",
+      "question": "Django model field for text data:",
+      "options": {
+        "A": "IntegerField",
+        "B": "BooleanField",
+        "C": "DateField",
+        "D": "FloatField",
+        "E": "CharField"
+      },
+      "answer": "E",
+      "answer_text": "CharField"
+    },
+    {
+      "id": 178,
+      "section": "РО 6.2",
+      "question": "Which field is used for large text?",
+      "options": {
+        "A": "CharField",
+        "B": "IntegerField",
+        "C": "BooleanField",
+        "D": "TextField",
+        "E": "DateField"
+      },
+      "answer": "D",
+      "answer_text": "TextField"
+    },
+    {
+      "id": 179,
+      "section": "РО 6.2",
+      "question": "Which Django command checks for errors?",
+      "options": {
+        "A": "test",
+        "B": "debug",
+        "C": "runserver",
+        "D": "migrate",
+        "E": "check"
+      },
+      "answer": "E",
+      "answer_text": "check"
+    },
+    {
+      "id": 180,
+      "section": "РО 6.2",
+      "question": "Django settings.py stores:",
+      "options": {
+        "A": "HTML code",
+        "B": "CSS files",
+        "C": "Project configuration",
+        "D": "Database data",
+        "E": "User data"
+      },
+      "answer": "C",
+      "answer_text": "Project configuration"
+    },
+    {
+      "id": 181,
+      "section": "РО 6.2",
+      "question": "Which database is recommended for production?",
+      "options": {
+        "A": "SQLite",
+        "B": "CSV",
+        "C": "XML",
+        "D": "PostgreSQL",
+        "E": "TXT"
+      },
+      "answer": "D",
+      "answer_text": "PostgreSQL"
+    },
+    {
+      "id": 182,
+      "section": "РО 6.2",
+      "question": "Django supports which OS?",
+      "options": {
+        "A": "Only Windows",
+        "B": "Only Linux",
+        "C": "Only macOS",
+        "D": "All operating systems",
+        "E": "Android only"
+      },
+      "answer": "D",
+      "answer_text": "All operating systems"
+    },
+    {
+      "id": 183,
+      "section": "РО 6.2",
+      "question": "Which Django feature improves security?",
+      "options": {
+        "A": "ORM only",
+        "B": "Templates",
+        "C": "Built-in protection against attacks",
+        "D": "Static files",
+        "E": "Admin panel"
+      },
+      "answer": "C",
+      "answer_text": "Built-in protection against attacks"
+    },
+    {
+      "id": 184,
+      "section": "РО 6.2",
+      "question": "Which attack Django protects against by default?",
+      "options": {
+        "A": "DDoS",
+        "B": "Virus",
+        "C": "SQL Injection",
+        "D": "Hardware failure",
+        "E": "Power loss"
+      },
+      "answer": "C",
+      "answer_text": "SQL Injection"
+    },
+    {
+      "id": 185,
+      "section": "РО 6.2",
+      "question": "Django uses which language for templates?",
+      "options": {
+        "A": "Java",
+        "B": "C++",
+        "C": "PHP",
+        "D": "HTML only",
+        "E": "Django Template Language"
+      },
+      "answer": "E",
+      "answer_text": "Django Template Language"
+    },
+    {
+      "id": 186,
+      "section": "РО 6.2",
+      "question": "Which command runs tests?",
+      "options": {
+        "A": "runserver",
+        "B": "migrate",
+        "C": "makemigrations",
+        "D": "python manage.py test",
+        "E": "check"
+      },
+      "answer": "D",
+      "answer_text": "python manage.py test"
+    },
+    {
+      "id": 187,
+      "section": "РО 6.2",
+      "question": "Django views can be:",
+      "options": {
+        "A": "Only classes",
+        "B": "Only functions",
+        "C": "Functions or classes",
+        "D": "Only templates",
+        "E": "Only models"
+      },
+      "answer": "C",
+      "answer_text": "Functions or classes"
+    },
+    {
+      "id": 188,
+      "section": "РО 6.2",
+      "question": "Which Django feature handles forms?",
+      "options": {
+        "A": "django.db",
+        "B": "django.urls",
+        "C": "django.views",
+        "D": "django.forms",
+        "E": "django.admin"
+      },
+      "answer": "D",
+      "answer_text": "django.forms"
+    },
+    {
+      "id": 189,
+      "section": "РО 6.2",
+      "question": "Which file defines URL for an app?",
+      "options": {
+        "A": "settings.py",
+        "B": "models.py",
+        "C": "views.py",
+        "D": "admin.py",
+        "E": "urls.py"
+      },
+      "answer": "E",
+      "answer_text": "urls.py"
+    },
+    {
+      "id": 190,
+      "section": "РО 6.2",
+      "question": "Django is:",
+      "options": {
+        "A": "Frontend framework",
+        "B": "Database system",
+        "C": "Operating system",
+        "D": "Programming language",
+        "E": "Backend web framework"
+      },
+      "answer": "E",
+      "answer_text": "Backend web framework"
+    },
+    {
+      "id": 191,
+      "section": "РО 6.2",
+      "question": "What is pip used for in Django projects?",
+      "options": {
+        "A": "Running server",
+        "B": "Creating databases",
+        "C": "Writing HTML",
+        "D": "Installing Python packages",
+        "E": "Creating users"
+      },
+      "answer": "D",
+      "answer_text": "Installing Python packages"
+    },
+    {
+      "id": 192,
+      "section": "РО 6.2",
+      "question": "Which file is executed to manage a Django project?",
+      "options": {
+        "A": "settings.py",
+        "B": "urls.py",
+        "C": "views.py",
+        "D": "admin.py",
+        "E": "manage.py"
+      },
+      "answer": "E",
+      "answer_text": "manage.py"
+    },
+    {
+      "id": 193,
+      "section": "РО 6.2",
+      "question": "What does DEBUG = True mean?",
+      "options": {
+        "A": "Production mode",
+        "B": "Database is off",
+        "C": "Server is stopped",
+        "D": "Development mode is enabled",
+        "E": "Security is disabled"
+      },
+      "answer": "D",
+      "answer_text": "Development mode is enabled"
+    },
+    {
+      "id": 194,
+      "section": "РО 6.2",
+      "question": "Which Django command stops the server?",
+      "options": {
+        "A": "stopserver",
+        "B": "exitserver",
+        "C": "Ctrl + C",
+        "D": "django stop",
+        "E": "python stop"
+      },
+      "answer": "C",
+      "answer_text": "Ctrl + C"
+    },
+    {
+      "id": 195,
+      "section": "РО 6.2",
+      "question": "Which Django setting defines allowed domains?",
+      "options": {
+        "A": "DEBUG",
+        "B": "DATABASES",
+        "C": "INSTALLED_APPS",
+        "D": "ALLOWED_HOSTS",
+        "E": "MIDDLEWARE"
+      },
+      "answer": "D",
+      "answer_text": "ALLOWED_HOSTS"
+    },
+    {
+      "id": 196,
+      "section": "РО 6.2",
+      "question": "Which Django module handles URLs?",
+      "options": {
+        "A": "django.db",
+        "B": "django.forms",
+        "C": "django.http",
+        "D": "django.urls",
+        "E": "django.auth"
+      },
+      "answer": "D",
+      "answer_text": "django.urls"
+    },
+    {
+      "id": 197,
+      "section": "РО 6.2",
+      "question": "What is a Django model?",
+      "options": {
+        "A": "HTML page",
+        "B": "CSS file",
+        "C": "Database table representation",
+        "D": "URL handler",
+        "E": "Template file"
+      },
+      "answer": "C",
+      "answer_text": "Database table representation"
+    },
+    {
+      "id": 198,
+      "section": "РО 6.2",
+      "question": "Which command shows all available Django commands?",
+      "options": {
+        "A": "showcommands",
+        "B": "list",
+        "C": "python manage.py help",
+        "D": "django help",
+        "E": "python Django"
+      },
+      "answer": "C",
+      "answer_text": "python manage.py help"
+    },
+    {
+      "id": 199,
+      "section": "РО 6.2",
+      "question": "Which Django command creates test database?",
+      "options": {
+        "A": "migrate",
+        "B": "makemigrations",
+        "C": "runserver",
+        "D": "python manage.py test",
+        "E": "createsuperuser"
+      },
+      "answer": "D",
+      "answer_text": "python manage.py test"
+    },
+    {
+      "id": 200,
+      "section": "РО 6.2",
+      "question": "What does INSTALLED_APPS contain?",
+      "options": {
+        "A": "HTML pages",
+        "B": "Middleware",
+        "C": "Database tables",
+        "D": "Users",
+        "E": "List of enabled apps"
+      },
+      "answer": "E",
+      "answer_text": "List of enabled apps"
+    },
+    {
+      "id": 201,
+      "section": "РО 6.2",
+      "question": "Which Django feature prevents CSRF attacks?",
+      "options": {
+        "A": "ORM",
+        "B": "Templates",
+        "C": "Middleware",
+        "D": "CSRF token",
+        "E": "Admin panel"
+      },
+      "answer": "D",
+      "answer_text": "CSRF token"
+    },
+    {
+      "id": 202,
+      "section": "РО 6.2",
+      "question": "What is urls.py used for?",
+      "options": {
+        "A": "Database settings",
+        "B": "HTML rendering",
+        "C": "Mapping URLs to views",
+        "D": "Creating users",
+        "E": "Styling pages"
+      },
+      "answer": "C",
+      "answer_text": "Mapping URLs to views"
+    },
+    {
+      "id": 203,
+      "section": "РО 6.2",
+      "question": "Which Django class is used for class-based views?",
+      "options": {
+        "A": "HttpRequest",
+        "B": "HttpResponse",
+        "C": "View",
+        "D": "Model",
+        "E": "Form"
+      },
+      "answer": "C",
+      "answer_text": "View"
+    },
+    {
+      "id": 204,
+      "section": "РО 6.2",
+      "question": "Which command opens Django shell?",
+      "options": {
+        "A": "openshell",
+        "B": "pythonshell",
+        "C": "shell open",
+        "D": "python manage.py shell",
+        "E": "django shell"
+      },
+      "answer": "D",
+      "answer_text": "python manage.py shell"
+    },
+    {
+      "id": 205,
+      "section": "РО 6.2",
+      "question": "What is Django shell used for?",
+      "options": {
+        "A": "Writing HTML",
+        "B": "Running server",
+        "C": "Testing code interactively",
+        "D": "Creating CSS",
+        "E": "Running browser"
+      },
+      "answer": "C",
+      "answer_text": "Testing code interactively"
+    },
+    {
+      "id": 206,
+      "section": "РО 6.2",
+      "question": "Which Django field stores True/False?",
+      "options": {
+        "A": "CharField",
+        "B": "IntegerField",
+        "C": "TextField",
+        "D": "BooleanField",
+        "E": "DateField"
+      },
+      "answer": "D",
+      "answer_text": "BooleanField"
+    },
+    {
+      "id": 207,
+      "section": "РО 6.2",
+      "question": "Which Django field stores dates?",
+      "options": {
+        "A": "CharField",
+        "B": "IntegerField",
+        "C": "DateField",
+        "D": "BooleanField",
+        "E": "FloatField"
+      },
+      "answer": "C",
+      "answer_text": "DateField"
+    },
+    {
+      "id": 208,
+      "section": "РО 6.2",
+      "question": "Which Django template tag is used for inheritance?",
+      "options": {
+        "A": "include",
+        "B": "for",
+        "C": "if",
+        "D": "extends",
+        "E": "block"
+      },
+      "answer": "D",
+      "answer_text": "extends"
+    },
+    {
+      "id": 209,
+      "section": "РО 6.2",
+      "question": "Which tag defines a block in templates?",
+      "options": {
+        "A": "if",
+        "B": "for",
+        "C": "extends",
+        "D": "block",
+        "E": "load"
+      },
+      "answer": "D",
+      "answer_text": "block"
+    },
+    {
+      "id": 210,
+      "section": "РО 6.2",
+      "question": "Which Django command removes migrations?",
+      "options": {
+        "A": "clear",
+        "B": "reset",
+        "C": "delete",
+        "D": "No direct command",
+        "E": "remove"
+      },
+      "answer": "D",
+      "answer_text": "No direct command"
+    },
+    {
+      "id": 211,
+      "section": "РО 6.2",
+      "question": "What does ForeignKey represent?",
+      "options": {
+        "A": "Primary key",
+        "B": "Relation between tables",
+        "C": "Text field",
+        "D": "Boolean value",
+        "E": "Date field"
+      },
+      "answer": "B",
+      "answer_text": "Relation between tables"
+    },
+    {
+      "id": 212,
+      "section": "РО 6.2",
+      "question": "Which relationship allows many objects?",
+      "options": {
+        "A": "OneToOne",
+        "B": "ManyToMany",
+        "C": "ForeignKey only",
+        "D": "SingleField",
+        "E": "TextRelation"
+      },
+      "answer": "B",
+      "answer_text": "ManyToMany"
+    },
+    {
+      "id": 213,
+      "section": "РО 6.2",
+      "question": "Which Django command applies migrations?",
+      "options": {
+        "A": "makemigrations",
+        "B": "startapp",
+        "C": "runserver",
+        "D": "migrate",
+        "E": "test"
+      },
+      "answer": "D",
+      "answer_text": "migrate"
+    },
+    {
+      "id": 214,
+      "section": "РО 6.2",
+      "question": "Which Django setting defines database config?",
+      "options": {
+        "A": "TEMPLATES",
+        "B": "STATICFILES",
+        "C": "MIDDLEWARE",
+        "D": "DATABASES",
+        "E": "AUTH_USER"
+      },
+      "answer": "D",
+      "answer_text": "DATABASES"
+    },
+    {
+      "id": 215,
+      "section": "РО 6.2",
+      "question": "Which Django file handles forms validation?",
+      "options": {
+        "A": "models.py",
+        "B": "views.py",
+        "C": "urls.py",
+        "D": "forms.py",
+        "E": "admin.py"
+      },
+      "answer": "D",
+      "answer_text": "forms.py"
+    },
+    {
+      "id": 216,
+      "section": "РО 6.2",
+      "question": "Which Django decorator restricts access?",
+      "options": {
+        "A": "csrf_token",
+        "B": "require_GET",
+        "C": "login_required",
+        "D": "render",
+        "E": "redirect"
+      },
+      "answer": "C",
+      "answer_text": "login_required"
+    },
+    {
+      "id": 217,
+      "section": "РО 6.2",
+      "question": "What is render() used for?",
+      "options": {
+        "A": "Saving data",
+        "B": "Redirecting user",
+        "C": "Returning HTML response",
+        "D": "Creating model",
+        "E": "Handling URLs"
+      },
+      "answer": "C",
+      "answer_text": "Returning HTML response"
+    },
+    {
+      "id": 218,
+      "section": "РО 6.2",
+      "question": "Which Django shortcut redirects user?",
+      "options": {
+        "A": "render",
+        "B": "response",
+        "C": "redirect",
+        "D": "view",
+        "E": "send"
+      },
+      "answer": "C",
+      "answer_text": "redirect"
+    },
+    {
+      "id": 219,
+      "section": "РО 6.2",
+      "question": "Which HTTP status code means OK?",
+      "options": {
+        "A": "404",
+        "B": "500",
+        "C": "301",
+        "D": "403",
+        "E": "200"
+      },
+      "answer": "E",
+      "answer_text": "200"
+    },
+    {
+      "id": 220,
+      "section": "РО 6.2",
+      "question": "Which Django model field auto-increments ID?",
+      "options": {
+        "A": "CharField",
+        "B": "TextField",
+        "C": "BooleanField",
+        "D": "AutoField",
+        "E": "DateField"
+      },
+      "answer": "D",
+      "answer_text": "AutoField"
+    },
+    {
+      "id": 221,
+      "section": "РО 6.2",
+      "question": "Which Django feature handles sessions?",
+      "options": {
+        "A": "ORM",
+        "B": "Templates",
+        "C": "Session framework",
+        "D": "Static files",
+        "E": "Signals"
+      },
+      "answer": "C",
+      "answer_text": "Session framework"
+    },
+    {
+      "id": 222,
+      "section": "РО 6.2",
+      "question": "Which Django setting defines static files path?",
+      "options": {
+        "A": "MEDIA_ROOT",
+        "B": "DATABASES",
+        "C": "STATIC_URL",
+        "D": "SECRET_KEY",
+        "E": "TEMPLATES"
+      },
+      "answer": "C",
+      "answer_text": "STATIC_URL"
+    },
+    {
+      "id": 223,
+      "section": "РО 6.2",
+      "question": "What is SECRET_KEY used for?",
+      "options": {
+        "A": "Database password",
+        "B": "User login",
+        "C": "Security and cryptography",
+        "D": "HTML encryption",
+        "E": "CSS protection"
+      },
+      "answer": "C",
+      "answer_text": "Security and cryptography"
+    },
+    {
+      "id": 224,
+      "section": "РО 6.2",
+      "question": "Which Django command creates a new app folder?",
+      "options": {
+        "A": "startproject",
+        "B": "startapp",
+        "C": "newapp",
+        "D": "createapp",
+        "E": "addapp"
+      },
+      "answer": "B",
+      "answer_text": "startapp"
+    },
+    {
+      "id": 225,
+      "section": "РО 6.2",
+      "question": "Which Django feature sends signals?",
+      "options": {
+        "A": "Middleware",
+        "B": "Templates",
+        "C": "ORM",
+        "D": "Signals",
+        "E": "Admin"
+      },
+      "answer": "D",
+      "answer_text": "Signals"
+    },
+    {
+      "id": 226,
+      "section": "РО 6.2",
+      "question": "Which file defines custom user model?",
+      "options": {
+        "A": "admin.py",
+        "B": "views.py",
+        "C": "models.py",
+        "D": "urls.py",
+        "E": "forms.py"
+      },
+      "answer": "C",
+      "answer_text": "models.py"
+    },
+    {
+      "id": 227,
+      "section": "РО 6.2",
+      "question": "Django supports which type of views?",
+      "options": {
+        "A": "Function only",
+        "B": "Class only",
+        "C": "Template only",
+        "D": "API only",
+        "E": "Function and class-based"
+      },
+      "answer": "E",
+      "answer_text": "Function and class-based"
+    },
+    {
+      "id": 228,
+      "section": "РО 6.2",
+      "question": "Which Django command checks project issues?",
+      "options": {
+        "A": "test",
+        "B": "migrate",
+        "C": "check",
+        "D": "runserver",
+        "E": "shell"
+      },
+      "answer": "C",
+      "answer_text": "check"
+    },
+    {
+      "id": 229,
+      "section": "РО 6.2",
+      "question": "Which Django feature helps reuse templates?",
+      "options": {
+        "A": "Models",
+        "B": "ORM",
+        "C": "Template inheritance",
+        "D": "Admin panel",
+        "E": "Forms"
+      },
+      "answer": "C",
+      "answer_text": "Template inheritance"
+    },
+    {
+      "id": 230,
+      "section": "РО 6.2",
+      "question": "Which Django admin action edits data?",
+      "options": {
+        "A": "Read only",
+        "B": "View only",
+        "C": "Create, update, delete",
+        "D": "Export only",
+        "E": "Login only"
+      },
+      "answer": "C",
+      "answer_text": "Create, update, delete"
+    },
+    {
+      "id": 231,
+      "section": "РО 6.2",
+      "question": "Which Django model field stores numbers?",
+      "options": {
+        "A": "CharField",
+        "B": "TextField",
+        "C": "IntegerField",
+        "D": "BooleanField",
+        "E": "DateField"
+      },
+      "answer": "C",
+      "answer_text": "IntegerField"
+    },
+    {
+      "id": 232,
+      "section": "РО 6.2",
+      "question": "Which Django setting enables templates?",
+      "options": {
+        "A": "DATABASES",
+        "B": "STATIC_URL",
+        "C": "TEMPLATES",
+        "D": "MIDDLEWARE",
+        "E": "AUTH"
+      },
+      "answer": "C",
+      "answer_text": "TEMPLATES"
+    },
+    {
+      "id": 233,
+      "section": "РО 6.2",
+      "question": "Which Django feature improves performance?",
+      "options": {
+        "A": "Templates",
+        "B": "Forms",
+        "C": "Caching",
+        "D": "Admin",
+        "E": "Signals"
+      },
+      "answer": "C",
+      "answer_text": "Caching"
+    },
+    {
+      "id": 234,
+      "section": "РО 6.2",
+      "question": "Which Django command loads fixtures?",
+      "options": {
+        "A": "dumpdata",
+        "B": "migrate",
+        "C": "loaddata",
+        "D": "test",
+        "E": "collectstatic"
+      },
+      "answer": "C",
+      "answer_text": "loaddata"
+    },
+    {
+      "id": 235,
+      "section": "РО 6.2",
+      "question": "Which Django command exports data?",
+      "options": {
+        "A": "loaddata",
+        "B": "test",
+        "C": "migrate",
+        "D": "dumpdata",
+        "E": "shell"
+      },
+      "answer": "D",
+      "answer_text": "dumpdata"
+    },
+    {
+      "id": 236,
+      "section": "РО 6.2",
+      "question": "Which Django model field stores email?",
+      "options": {
+        "A": "CharField",
+        "B": "TextField",
+        "C": "IntegerField",
+        "D": "EmailField",
+        "E": "URLField"
+      },
+      "answer": "D",
+      "answer_text": "EmailField"
+    },
+    {
+      "id": 237,
+      "section": "РО 6.2",
+      "question": "Which Django model field stores URLs?",
+      "options": {
+        "A": "TextField",
+        "B": "CharField",
+        "C": "URLField",
+        "D": "IntegerField",
+        "E": "BooleanField"
+      },
+      "answer": "C",
+      "answer_text": "URLField"
+    },
+    {
+      "id": 238,
+      "section": "РО 6.2",
+      "question": "Which Django feature handles file uploads?",
+      "options": {
+        "A": "ORM",
+        "B": "Templates",
+        "C": "Middleware",
+        "D": "FileField",
+        "E": "Signals"
+      },
+      "answer": "D",
+      "answer_text": "FileField"
+    },
+    {
+      "id": 239,
+      "section": "РО 6.2",
+      "question": "Which Django setting defines media files path?",
+      "options": {
+        "A": "STATIC_URL",
+        "B": "STATIC_ROOT",
+        "C": "MEDIA_ROOT",
+        "D": "DATABASES",
+        "E": "TEMPLATES"
+      },
+      "answer": "C",
+      "answer_text": "MEDIA_ROOT"
+    },
+    {
+      "id": 240,
+      "section": "РО 6.2",
+      "question": "Django is best described as:",
+      "options": {
+        "A": "Database",
+        "B": "Frontend library",
+        "C": "API only tool",
+        "D": "CMS",
+        "E": "High-level Python web framework"
+      },
+      "answer": "E",
+      "answer_text": "High-level Python web framework"
+    },
+    {
+      "id": 241,
+      "section": "РО 6.2",
+      "question": "What is a Django view?",
+      "options": {
+        "A": "Database table",
+        "B": "HTML file",
+        "C": "CSS file",
+        "D": "Function or class that handles requests",
+        "E": "URL pattern"
+      },
+      "answer": "D",
+      "answer_text": "Function or class that handles requests"
+    },
+    {
+      "id": 242,
+      "section": "РО 6.2",
+      "question": "Which Django function loads templates?",
+      "options": {
+        "A": "load()",
+        "B": "template()",
+        "C": "render()",
+        "D": "show()",
+        "E": "display()"
+      },
+      "answer": "C",
+      "answer_text": "render()"
+    },
+    {
+      "id": 243,
+      "section": "РО 6.2",
+      "question": "Which Django file connects views and URLs?",
+      "options": {
+        "A": "models.py",
+        "B": "admin.py",
+        "C": "settings.py",
+        "D": "urls.py",
+        "E": "forms.py"
+      },
+      "answer": "D",
+      "answer_text": "urls.py"
+    },
+    {
+      "id": 244,
+      "section": "РО 6.2",
+      "question": "What does python manage.py runserver do?",
+      "options": {
+        "A": "Creates database",
+        "B": "Runs tests",
+        "C": "Stops server",
+        "D": "Starts development server",
+        "E": "Creates app"
+      },
+      "answer": "D",
+      "answer_text": "Starts development server"
+    },
+    {
+      "id": 245,
+      "section": "РО 6.2",
+      "question": "Which Django setting turns off debug info?",
+      "options": {
+        "A": "DEBUG = ON",
+        "B": "DEBUG = False",
+        "C": "DEBUG = 1",
+        "D": "DEBUG = None",
+        "E": "DEBUG = Stop"
+      },
+      "answer": "B",
+      "answer_text": "DEBUG = False"
+    },
+    {
+      "id": 246,
+      "section": "РО 6.2",
+      "question": "Which Django component handles database queries?",
+      "options": {
+        "A": "Templates",
+        "B": "Views",
+        "C": "ORM",
+        "D": "URLs",
+        "E": "Forms"
+      },
+      "answer": "C",
+      "answer_text": "ORM"
+    },
+    {
+      "id": 247,
+      "section": "РО 6.2",
+      "question": "Which Django model field is required by default?",
+      "options": {
+        "A": "CharField",
+        "B": "TextField",
+        "C": "IntegerField",
+        "D": "BooleanField",
+        "E": "id field"
+      },
+      "answer": "E",
+      "answer_text": "id field"
+    },
+    {
+      "id": 248,
+      "section": "РО 6.2",
+      "question": "Which Django admin feature allows data editing?",
+      "options": {
+        "A": "Read mode",
+        "B": "View mode",
+        "C": "CRUD interface",
+        "D": "Export tool",
+        "E": "Debug panel"
+      },
+      "answer": "C",
+      "answer_text": "CRUD interface"
+    },
+    {
+      "id": 249,
+      "section": "РО 6.2",
+      "question": "Which Django module handles HTTP responses?",
+      "options": {
+        "A": "django.db",
+        "B": "django.forms",
+        "C": "django.http",
+        "D": "django.urls",
+        "E": "django.views"
+      },
+      "answer": "C",
+      "answer_text": "django.http"
+    },
+    {
+      "id": 250,
+      "section": "РО 6.2",
+      "question": "Which Django object represents a user?",
+      "options": {
+        "A": "Request",
+        "B": "Response",
+        "C": "Session",
+        "D": "User model",
+        "E": "Template"
+      },
+      "answer": "D",
+      "answer_text": "User model"
+    },
+    {
+      "id": 251,
+      "section": "РО 6.2",
+      "question": "Which Django feature manages users and permissions?",
+      "options": {
+        "A": "ORM",
+        "B": "Templates",
+        "C": "Authentication system",
+        "D": "Static files",
+        "E": "Signals"
+      },
+      "answer": "C",
+      "answer_text": "Authentication system"
+    },
+    {
+      "id": 252,
+      "section": "РО 6.2",
+      "question": "Which Django setting stores secret value?",
+      "options": {
+        "A": "DATABASES",
+        "B": "DEBUG",
+        "C": "STATIC_URL",
+        "D": "SECRET_KEY",
+        "E": "MIDDLEWARE"
+      },
+      "answer": "D",
+      "answer_text": "SECRET_KEY"
+    },
+    {
+      "id": 253,
+      "section": "РО 6.2",
+      "question": "Which Django command creates database schema?",
+      "options": {
+        "A": "makedb",
+        "B": "migrate",
+        "C": "startapp",
+        "D": "runserver",
+        "E": "shell"
+      },
+      "answer": "B",
+      "answer_text": "migrate"
+    },
+    {
+      "id": 254,
+      "section": "РО 6.2",
+      "question": "Which Django template tag is used for loops?",
+      "options": {
+        "A": "if",
+        "B": "block",
+        "C": "extends",
+        "D": "for",
+        "E": "include"
+      },
+      "answer": "D",
+      "answer_text": "for"
+    },
+    {
+      "id": 255,
+      "section": "РО 6.2",
+      "question": "Which Django template tag loads static files?",
+      "options": {
+        "A": "import",
+        "B": "css",
+        "C": "load static",
+        "D": "staticfile",
+        "E": "include static"
+      },
+      "answer": "C",
+      "answer_text": "load static"
+    },
+    {
+      "id": 256,
+      "section": "РО 6.2",
+      "question": "Which Django setting defines language?",
+      "options": {
+        "A": "TIME_ZONE",
+        "B": "DATABASES",
+        "C": "STATIC_URL",
+        "D": "LANGUAGE_CODE",
+        "E": "USE_TZ"
+      },
+      "answer": "D",
+      "answer_text": "LANGUAGE_CODE"
+    },
+    {
+      "id": 257,
+      "section": "РО 6.2",
+      "question": "Which Django setting defines time zone?",
+      "options": {
+        "A": "LANGUAGE_CODE",
+        "B": "STATIC_ROOT",
+        "C": "TIME_ZONE",
+        "D": "MEDIA_ROOT",
+        "E": "DATABASES"
+      },
+      "answer": "C",
+      "answer_text": "TIME_ZONE"
+    },
+    {
+      "id": 258,
+      "section": "РО 6.2",
+      "question": "Which Django feature supports internationalization?",
+      "options": {
+        "A": "ORM",
+        "B": "Admin",
+        "C": "i18n",
+        "D": "Sessions",
+        "E": "Signals"
+      },
+      "answer": "C",
+      "answer_text": "i18n"
+    },
+    {
+      "id": 259,
+      "section": "РО 6.2",
+      "question": "Which Django command creates migrations files?",
+      "options": {
+        "A": "migrate",
+        "B": "makemigrations",
+        "C": "startproject",
+        "D": "test",
+        "E": "runserver"
+      },
+      "answer": "B",
+      "answer_text": "makemigrations"
+    },
+    {
+      "id": 260,
+      "section": "РО 6.2",
+      "question": "Which Django model field stores decimal numbers?",
+      "options": {
+        "A": "IntegerField",
+        "B": "FloatField",
+        "C": "DecimalField",
+        "D": "BooleanField",
+        "E": "CharField"
+      },
+      "answer": "C",
+      "answer_text": "DecimalField"
+    },
+    {
+      "id": 261,
+      "section": "РО 6.2",
+      "question": "Which Django feature helps speed up responses?",
+      "options": {
+        "A": "Forms",
+        "B": "Signals",
+        "C": "Caching",
+        "D": "Templates",
+        "E": "Admin"
+      },
+      "answer": "C",
+      "answer_text": "Caching"
+    },
+    {
+      "id": 262,
+      "section": "РО 6.2",
+      "question": "Which Django middleware handles security?",
+      "options": {
+        "A": "ORM",
+        "B": "Templates",
+        "C": "Views",
+        "D": "SecurityMiddleware",
+        "E": "Forms"
+      },
+      "answer": "D",
+      "answer_text": "SecurityMiddleware"
+    },
+    {
+      "id": 263,
+      "section": "РО 6.2",
+      "question": "Which Django command removes database tables?",
+      "options": {
+        "A": "dropdb",
+        "B": "reset",
+        "C": "delete",
+        "D": "No direct command",
+        "E": "cleardb"
+      },
+      "answer": "D",
+      "answer_text": "No direct command"
+    },
+    {
+      "id": 264,
+      "section": "РО 6.2",
+      "question": "Which Django model field stores time?",
+      "options": {
+        "A": "DateField",
+        "B": "TimeField",
+        "C": "CharField",
+        "D": "IntegerField",
+        "E": "BooleanField"
+      },
+      "answer": "B",
+      "answer_text": "TimeField"
+    },
+    {
+      "id": 265,
+      "section": "РО 6.2",
+      "question": "Which Django feature logs users in?",
+      "options": {
+        "A": "Sessions",
+        "B": "Middleware",
+        "C": "Authentication",
+        "D": "ORM",
+        "E": "Signals"
+      },
+      "answer": "C",
+      "answer_text": "Authentication"
+    },
+    {
+      "id": 266,
+      "section": "РО 6.2",
+      "question": "Which Django function returns JSON response?",
+      "options": {
+        "A": "render",
+        "B": "redirect",
+        "C": "JsonResponse",
+        "D": "HttpRequest",
+        "E": "HttpServer"
+      },
+      "answer": "C",
+      "answer_text": "JsonResponse"
+    },
+    {
+      "id": 267,
+      "section": "РО 6.2",
+      "question": "Which Django app handles static files?",
+      "options": {
+        "A": "django.db",
+        "B": "django.http",
+        "C": "django.contrib.staticfiles",
+        "D": "django.auth",
+        "E": "django.forms"
+      },
+      "answer": "C",
+      "answer_text": "django.contrib.staticfiles"
+    },
+    {
+      "id": 268,
+      "section": "РО 6.2",
+      "question": "Which Django setting lists middleware classes?",
+      "options": {
+        "A": "INSTALLED_APPS",
+        "B": "DATABASES",
+        "C": "TEMPLATES",
+        "D": "MIDDLEWARE",
+        "E": "AUTH"
+      },
+      "answer": "D",
+      "answer_text": "MIDDLEWARE"
+    },
+    {
+      "id": 269,
+      "section": "РО 6.2",
+      "question": "Which Django feature protects passwords?",
+      "options": {
+        "A": "ORM",
+        "B": "Templates",
+        "C": "Password hashing",
+        "D": "Sessions",
+        "E": "URLs"
+      },
+      "answer": "C",
+      "answer_text": "Password hashing"
+    },
+    {
+      "id": 270,
+      "section": "РО 6.2",
+      "question": "Which Django command checks configuration errors?",
+      "options": {
+        "A": "test",
+        "B": "migrate",
+        "C": "check",
+        "D": "shell",
+        "E": "runserver"
+      },
+      "answer": "C",
+      "answer_text": "check"
+    },
+    {
+      "id": 271,
+      "section": "РО 6.2",
+      "question": "Which Django model field stores images?",
+      "options": {
+        "A": "FileField",
+        "B": "CharField",
+        "C": "ImageField",
+        "D": "TextField",
+        "E": "URLField"
+      },
+      "answer": "C",
+      "answer_text": "ImageField"
+    },
+    {
+      "id": 272,
+      "section": "РО 6.2",
+      "question": "Which Django package is needed for ImageField?",
+      "options": {
+        "A": "NumPy",
+        "B": "Requests",
+        "C": "Pillow",
+        "D": "Flask",
+        "E": "Pandas"
+      },
+      "answer": "C",
+      "answer_text": "Pillow"
+    },
+    {
+      "id": 273,
+      "section": "РО 6.2",
+      "question": "Which Django feature allows API creation?",
+      "options": {
+        "A": "Templates",
+        "B": "Admin",
+        "C": "Django REST Framework",
+        "D": "ORM",
+        "E": "Signals"
+      },
+      "answer": "C",
+      "answer_text": "Django REST Framework"
+    },
+    {
+      "id": 274,
+      "section": "РО 6.2",
+      "question": "Which Django decorator requires POST method?",
+      "options": {
+        "A": "login_required",
+        "B": "csrf_token",
+        "C": "require_POST",
+        "D": "require_GET",
+        "E": "staff_required"
+      },
+      "answer": "C",
+      "answer_text": "require_POST"
+    },
+    {
+      "id": 275,
+      "section": "РО 6.2",
+      "question": "Which Django setting defines allowed static dirs?",
+      "options": {
+        "A": "STATIC_URL",
+        "B": "STATIC_ROOT",
+        "C": "STATICFILES_DIRS",
+        "D": "MEDIA_ROOT",
+        "E": "DATABASES"
+      },
+      "answer": "C",
+      "answer_text": "STATICFILES_DIRS"
+    },
+    {
+      "id": 276,
+      "section": "РО 6.2",
+      "question": "Which Django template filter makes text uppercase?",
+      "options": {
+        "A": "lower",
+        "B": "title",
+        "C": "capitalize",
+        "D": "upper",
+        "E": "big"
+      },
+      "answer": "D",
+      "answer_text": "upper"
+    },
+    {
+      "id": 277,
+      "section": "РО 6.2",
+      "question": "Which Django feature connects signals?",
+      "options": {
+        "A": "ORM",
+        "B": "Admin",
+        "C": "Signals framework",
+        "D": "Templates",
+        "E": "URLs"
+      },
+      "answer": "C",
+      "answer_text": "Signals framework"
+    },
+    {
+      "id": 278,
+      "section": "РО 6.2",
+      "question": "Which Django command shows SQL queries?",
+      "options": {
+        "A": "test",
+        "B": "shell",
+        "C": "dbshell",
+        "D": "migrate",
+        "E": "check"
+      },
+      "answer": "C",
+      "answer_text": "dbshell"
+    },
+    {
+      "id": 279,
+      "section": "РО 6.2",
+      "question": "Which Django file usually contains business logic?",
+      "options": {
+        "A": "models.py",
+        "B": "urls.py",
+        "C": "views.py",
+        "D": "settings.py",
+        "E": "admin.py"
+      },
+      "answer": "C",
+      "answer_text": "views.py"
+    },
+    {
+      "id": 280,
+      "section": "РО 6.2",
+      "question": "Which Django admin feature allows customization?",
+      "options": {
+        "A": "Themes",
+        "B": "CSS editor",
+        "C": "ModelAdmin",
+        "D": "ORM",
+        "E": "Middleware"
+      },
+      "answer": "C",
+      "answer_text": "ModelAdmin"
+    },
+    {
+      "id": 281,
+      "section": "РО 6.2",
+      "question": "Which Django feature stores user data between requests?",
+      "options": {
+        "A": "Cookies only",
+        "B": "Cache",
+        "C": "Sessions",
+        "D": "ORM",
+        "E": "Signals"
+      },
+      "answer": "C",
+      "answer_text": "Sessions"
+    },
+    {
+      "id": 282,
+      "section": "РО 6.2",
+      "question": "Which Django setting enables CSRF protection?",
+      "options": {
+        "A": "DEBUG",
+        "B": "DATABASES",
+        "C": "MIDDLEWARE",
+        "D": "STATIC_URL",
+        "E": "TEMPLATE"
+      },
+      "answer": "C",
+      "answer_text": "MIDDLEWARE"
+    },
+    {
+      "id": 283,
+      "section": "РО 6.2",
+      "question": "Which Django object handles form validation?",
+      "options": {
+        "A": "Model",
+        "B": "View",
+        "C": "Form",
+        "D": "Template",
+        "E": "URL"
+      },
+      "answer": "C",
+      "answer_text": "Form"
+    },
+    {
+      "id": 284,
+      "section": "РО 6.2",
+      "question": "Which Django field is optional by default?",
+      "options": {
+        "A": "id",
+        "B": "CharField",
+        "C": "IntegerField",
+        "D": "Field with blank=True",
+        "E": "DateField"
+      },
+      "answer": "D",
+      "answer_text": "Field with blank=True"
+    },
+    {
+      "id": 285,
+      "section": "РО 6.2",
+      "question": "Which Django template tag includes another template?",
+      "options": {
+        "A": "extends",
+        "B": "load",
+        "C": "block",
+        "D": "include",
+        "E": "static"
+      },
+      "answer": "D",
+      "answer_text": "include"
+    },
+    {
+      "id": 286,
+      "section": "РО 6.2",
+      "question": "Which Django command resets app migrations?",
+      "options": {
+        "A": "reset",
+        "B": "clear",
+        "C": "delete",
+        "D": "Manual delete required",
+        "E": "migrate"
+      },
+      "answer": "D",
+      "answer_text": "Manual delete required"
+    },
+    {
+      "id": 287,
+      "section": "РО 6.2",
+      "question": "Which Django setting controls logging?",
+      "options": {
+        "A": "DEBUG",
+        "B": "DATABASES",
+        "C": "LOGGING",
+        "D": "TEMPLATES",
+        "E": "STATIC_URL"
+      },
+      "answer": "C",
+      "answer_text": "LOGGING"
+    },
+    {
+      "id": 288,
+      "section": "РО 6.2",
+      "question": "Which Django feature supports pagination?",
+      "options": {
+        "A": "ORM",
+        "B": "Templates",
+        "C": "Paginator",
+        "D": "Signals",
+        "E": "Middleware"
+      },
+      "answer": "C",
+      "answer_text": "Paginator"
+    },
+    {
+      "id": 289,
+      "section": "РО 6.2",
+      "question": "Which Django object handles database records?",
+      "options": {
+        "A": "View",
+        "B": "Template",
+        "C": "Model",
+        "D": "URL",
+        "E": "Form"
+      },
+      "answer": "C",
+      "answer_text": "Model"
+    },
+    {
+      "id": 290,
+      "section": "РО 6.2",
+      "question": "Django is commonly used with which frontend?",
+      "options": {
+        "A": "Django only",
+        "B": "Any frontend (React, HTML, etc.)",
+        "C": "React only",
+        "D": "Angular only",
+        "E": "Vue only"
+      },
+      "answer": "B",
+      "answer_text": "Any frontend (React, HTML, etc.)"
+    }
+  ]
+}

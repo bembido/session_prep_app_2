@@ -1,6 +1,6 @@
 # Session Prep
 
-Flutter quiz app that collects a user name, stores it in Firebase Realtime
+Flutter session preparation app that collects a user name, stores it in Firebase Realtime
 Database, and serves a random set of multiple-choice questions from a local
 JSON asset.
 
